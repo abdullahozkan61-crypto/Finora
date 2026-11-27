@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f2f4f9"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Taksit Takibim"><meta name="description" content="Apple taksitlerinin kişisel ödeme takip paneli"><link rel="apple-touch-icon" sizes="180x180" href="./takip-iphone-20261122.png"><link rel="apple-touch-icon-precomposed" href="./takip-iphone-20261122.png"><link rel="icon" type="image/png" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest?v=github-v25"><title>Taksit Takibim</title>
+<style>
+:root{color-scheme:light;--ink:#152723;--muted:#71817b;--surface:#fff;--canvas:#f6f8f7;--line:#e7edeb;--green:#187a55;--pale:#d6eee1;--navy:#1c3540;--radius:19px}*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.42 -apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:3px}main{max-width:1180px;margin:0 auto;padding:19px 20px 60px}h1,h2,h3,p{margin:0}.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.eyebrow{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#5e8573;font-weight:800}.head h1{font-size:27px;font-weight:750;letter-spacing:-.055em;margin-top:2px}.date{font-size:12px;color:var(--muted);margin-top:2px}.btn{border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-weight:680;padding:10px 12px;white-space:nowrap}.btn.primary{background:var(--green);border-color:var(--green);color:#fff}.btn.smol{padding:6px 9px;font-size:12px}.btn.ghost{background:transparent}.btn.danger{color:#b44844}.btn:hover{filter:brightness(.97)}.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;min-width:0}.kpi span{font-size:11px;color:var(--muted);font-weight:650}.kpi strong{display:block;font-size:clamp(16px,2.5vw,27px);font-weight:770;letter-spacing:-.055em;margin-top:5px;white-space:nowrap}.kpi.paid strong{color:var(--green)}.top{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:17px;min-width:0}.panel-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.panel-title h2{font-size:15px;letter-spacing:-.025em}.hint{font-size:11px;color:var(--muted)}.overview{display:grid;grid-template-columns:minmax(172px,43%) minmax(0,1fr);gap:16px;align-items:center}.donut{position:relative;width:100%;max-width:280px;aspect-ratio:1;margin:auto;border-radius:50%;background:conic-gradient(var(--green) 0deg var(--angle,0deg),var(--pale) var(--angle,0deg) 360deg);display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(15,94,60,.06)}.donut:before{content:"";position:absolute;inset:21%;border-radius:50%;background:white}.donut-center{position:relative;text-align:center}.donut-center strong{font-size:clamp(22px,3.4vw,38px);letter-spacing:-.07em}.donut-center small{display:block;font-size:11px;color:var(--muted);margin-top:-2px}.legend{display:flex;gap:14px;justify-content:center;margin-top:11px;font-size:11px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:5px}.sq{width:9px;height:9px;border-radius:3px;background:var(--green);display:inline-block}.sq.light{background:var(--pale);border:1px solid #acd4be}.price-list{display:grid;gap:7px}.price-row{border-bottom:1px solid #edf2ee;padding:6px 0;min-width:0}.price-row:last-child{border-bottom:none}.price-name{font-weight:690;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.price-line{font-weight:770;font-size:13px;letter-spacing:-.015em;margin-top:1px}.price-line em{font-style:normal;font-weight:520;color:var(--muted);font-size:11px}.price-note{font-size:10px;color:var(--muted)}.product{padding:10px 0;border-bottom:1px solid #edf2ee}.product:last-child{border-bottom:none}.product-head{display:flex;justify-content:space-between;align-items:center;gap:7px;margin-bottom:5px}.product-head strong{font-size:12px}.product-head span{font-size:11px;color:var(--muted)}.progress{display:flex;gap:3px;width:100%}.segment{height:11px;background:var(--pale);flex:1;border-radius:3px;min-width:2px}.segment.done{background:var(--green)}.prod-sub{display:flex;justify-content:space-between;margin-top:6px;font-size:10px;color:var(--muted)}.prod-sub button{border:0;background:transparent;color:var(--green);font-weight:750;padding:0}.months-panel{margin-top:12px}.month-chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.chip{border:1px solid var(--line);border-radius:12px;background:#fafcfa;padding:9px;min-width:0}.chip.active{border-color:#9aceb4;background:#eff8f2}.chip small{display:block;color:var(--muted);font-size:10px;white-space:nowrap}.chip strong{font-size:13px;letter-spacing:-.035em;white-space:nowrap}.timeline-panel{margin-top:12px}.timeline-scroll{max-width:100%;overflow:auto;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}.timeline{border-collapse:separate;border-spacing:0;font-size:11px;white-space:nowrap;width:max-content;min-width:100%}.timeline th,.timeline td{padding:8px 5px;text-align:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:69px}.timeline th{background:#eff5f1;font-size:10px;font-weight:750}.timeline th:first-child,.timeline td:first-child{position:sticky;left:0;z-index:3;min-width:145px;max-width:145px;text-align:left;padding:9px 10px;background:#fff;box-shadow:2px 0 5px rgba(0,0,0,.03)}.timeline th:first-child{z-index:5;background:#eff5f1}.timeline tr:last-child td{border-bottom:0}.timeline tr td:last-child,.timeline tr th:last-child{border-right:0}.timeline .now{background:#e6f2e9}.timeline .pname{font-size:11px;font-weight:700;white-space:normal;line-height:1.25}.timeline .psub{font-size:9px;color:var(--muted);font-weight:500;margin-top:3px}.paycell{border:1px solid #c9e5d7;border-radius:7px;background:#e6f4ea;color:#317e59;min-width:38px;min-height:33px;font-size:13px;font-weight:900}.paycell.done{background:var(--green);border-color:var(--green);color:white}.cellamt{font-size:9px;margin-top:2px;color:var(--muted)}.total-row td{background:#f0f5f2;font-weight:790}.total-row td:first-child{background:#e8f0eb}.details{margin-top:12px}.details summary{cursor:pointer;font-weight:750;font-size:13px}.details summary::marker{color:var(--green)}.detail-group{margin-top:13px;padding-top:9px;border-top:1px solid var(--line)}.detail-heading{font-size:12px;font-weight:800;margin-bottom:6px}.payment{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #f0f2f1;font-size:11px}.payment:last-child{border-bottom:0}.payment button{border:1px solid #cee9da;border-radius:8px;padding:5px 7px;background:#edf8f0;font-size:10px;color:var(--green);font-weight:740}.payment button.done{background:var(--green);color:white}.bottom{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.foot{color:var(--muted);font-size:11px;line-height:1.55}.foot p+p{margin-top:5px}.nowrap{white-space:nowrap}dialog{border:0;border-radius:20px;box-shadow:0 15px 70px #1b3f3036;width:min(470px,calc(100% - 24px));max-height:90dvh;overflow:auto;padding:20px;color:var(--ink)}dialog::backdrop{background:#14291f77}.modalhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.modalhead h2{font-size:20px;letter-spacing:-.03em}.close{border:0;background:#f1f5f2;border-radius:9px;width:30px;height:30px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:720}.field input{width:100%;min-width:0;border:1px solid #dbe5df;border-radius:10px;padding:11px;background:#fff;color:var(--ink);font-size:16px}.field small{font-size:10px;color:var(--muted)}.modalactions{display:flex;justify-content:space-between;gap:8px;margin-top:17px}.modalactions .right{display:flex;gap:8px}.form-error{color:#b83e3a;font-size:12px;min-height:16px;margin-top:7px}.pill{font-size:10px;border-radius:50px;background:#e8f5ed;padding:4px 8px;color:var(--green);font-weight:750}.empty{color:var(--muted);font-size:12px;padding:7px}#importFile{display:none}@media(max-width:740px){main{padding:14px 12px 52px}.head h1{font-size:24px}.kpis{gap:6px}.kpi{padding:12px 8px;border-radius:13px}.kpi span{font-size:10px}.kpi strong{font-size:clamp(13px,3.8vw,19px)}.panel{padding:13px;border-radius:15px}.top{grid-template-columns:1fr}.overview{grid-template-columns:minmax(0,47%) minmax(0,1fr);gap:10px}.donut{max-width:245px}.donut-center strong{font-size:clamp(23px,7vw,36px)}.price-line{font-size:11px}.price-line em{font-size:10px}.price-name{font-size:11px}.price-list{gap:4px}.price-row{padding:4px 0}.month-chips{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.chip{padding:7px 4px}.chip strong{font-size:clamp(9px,2.7vw,13px)}.chip small{font-size:9px}.head .btn{padding:9px;font-size:12px}}@media(max-width:370px){.overview{grid-template-columns:45% 55%;gap:5px}.donut:before{inset:22%}.price-line{font-size:10px}.price-note{font-size:9px}.kpi strong{font-size:13px}.head h1{font-size:22px}}@media(min-width:741px){.top .panel{min-height:350px}}@media(prefers-reduced-motion:no-preference){.btn,.paycell{transition:filter .15s,transform .15s}.paycell:active{transform:scale(.94)}}
+
+/* Tek tarih basligi ve altinda tum urunlerin es buyuk taksit kutulari */
+.top{display:block}.top>.panel{width:100%}
+.timeline-scroll{position:relative;overflow:auto;max-height:366px;overscroll-behavior:contain;touch-action:pan-x pan-y;scrollbar-width:thin}
+.timeline{table-layout:fixed;width:max-content;min-width:0}
+.timeline th,.timeline td{width:78px;min-width:78px;max-width:78px;height:70px;padding:7px 3px;vertical-align:middle}
+.timeline thead th{height:43px}
+.timeline th:first-child,.timeline td:first-child{width:145px;min-width:145px;max-width:145px}
+.timeline .paycell{display:flex;align-items:center;justify-content:center;margin:auto;width:35px;height:35px;min-width:35px;min-height:35px;padding:0;border-radius:8px;font-size:19px}
+.timeline .cellamt{font-variant-numeric:tabular-nums}
+.timeline .total-row td{height:43px;font-size:10px}
+@media(max-width:740px){.timeline th,.timeline td{width:66px;min-width:66px;max-width:66px}.timeline th:first-child,.timeline td:first-child{width:125px;min-width:125px;max-width:125px;padding:7px}.timeline .paycell{width:34px;height:34px;min-width:34px;min-height:34px}}
+
+/* v4: calm green with amber, indigo and mint accents */
+:root{--canvas:#f3f7f5;--line:#dfebe5;--green:#13845c;--pale:#d4efe2;--ink:#17362c;--muted:#647f77}
+body{background:radial-gradient(ellipse at 12% 0%,#e1f4e9 0,transparent 42%),radial-gradient(ellipse at 94% 27%,#eaf0ff 0,transparent 38%),#f3f7f5}
+.head h1{color:#155e45}.head .eyebrow{color:#6371b1}.btn.primary{background:linear-gradient(135deg,#13845c,#29a27b);box-shadow:0 5px 14px #1684582b}
+.kpi{box-shadow:0 3px 14px #26584009;border-color:#e0eae5}
+.kpi:first-child{background:linear-gradient(135deg,#e8f4fe,#f7fbff);border-color:#dceaf7}
+.kpi.paid{background:linear-gradient(135deg,#dff7ea,#f7fffa);border-color:#c6ead7}
+.kpi:last-child{background:linear-gradient(135deg,#fff2df,#fffbf5);border-color:#f3e5cd}
+.kpi:first-child strong{color:#285c87}.kpi:last-child strong{color:#a46527}
+.panel{box-shadow:0 4px 23px #16462c0a}
+.pill{background:#e0eafa;color:#5261a6}
+.price-row:nth-child(2){border-left:3px solid #7d90d8;padding-left:8px}
+.price-row:nth-child(3){border-left:3px solid #e8ad58;padding-left:8px}
+.price-row:nth-child(4){border-left:3px solid #36a5a0;padding-left:8px}
+.price-row:first-child{border-left:3px solid #219c75;padding-left:8px}
+.timeline thead th{background:#dcece5;color:#225644}
+.timeline tr td:first-child{background:#fbfdfb}
+.timeline .now{background:#e2f2e8!important}
+.timeline .paycell.done{background:linear-gradient(140deg,#10875d,#28a879);box-shadow:0 2px 5px #0d8a531f}
+.timeline .paycell:not(.done){background:#e9f8ee;border-color:#b5dec7}
+.timeline .total-row td{background:#eaf3fc;color:#345e83}
+.timeline .total-row td:first-child{background:#dceafa;color:#345e83}
+.timeline-scroll{scroll-snap-type:none}
+.timeline thead th{position:sticky;top:0;z-index:4;background:#dcece5}.timeline thead th:first-child{z-index:6;background:#dcece5}
+.head-actions{display:flex;align-items:center;gap:8px}.language-switch{display:inline-flex;padding:3px;border:1px solid var(--line);border-radius:11px;background:#fff;flex-shrink:0}.langbtn{border:0;background:transparent;border-radius:8px;color:var(--muted);font-weight:750;font-size:12px;padding:7px 9px}.langbtn.selected{background:var(--green);color:#fff}@media(max-width:420px){.head-actions{gap:5px}.langbtn{padding:6px 7px}.head .btn{font-size:11px;padding:8px 7px}.head h1{font-size:22px}}
+/* Ürün isimleri: grafik yüksekliğini büyütmeden dikey kaydırma */
+.overview .price-list{max-height:220px;overflow-y:auto;overflow-x:hidden;min-height:0;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#b4d8c5 transparent;padding-right:5px;align-self:center}
+.overview .price-list::-webkit-scrollbar{width:5px}
+.overview .price-list::-webkit-scrollbar-thumb{background:#b4d8c5;border-radius:8px}
+@media(max-width:740px){.overview .price-list{max-height:176px}}
+
+/* iPhone: kaydırma sınırında esnemeyi engelle; tablo başlığını sabit tut. */
+html,body{overscroll-behavior:none}
+.timeline-scroll{overscroll-behavior:none;overflow-anchor:none}
+.timeline thead th{position:sticky;top:0;z-index:4;background:#dcece5}
+.timeline thead th:first-child{position:sticky;top:0;left:0;z-index:6;background:#dcece5}
+.overview .price-list{overscroll-behavior:none}
+
+/* 2026: midnight, iris and apricot */
+:root{--ink:#17243b;--muted:#647187;--canvas:#f2f4f9;--line:#e1e5ef;--green:#5951d8;--pale:#f5dfc9;--surface:#fff;--radius:22px}
+body{background:radial-gradient(ellipse at 100% 0%,#e8e5ff 0,transparent 38%),#f2f4f9}
+.head h1{color:#17243b}.head .eyebrow{color:#655db3}.btn.primary{background:#5148cf;border-color:#5148cf;box-shadow:0 5px 14px #5148cf28}.langbtn.selected{background:#222e49}.panel{border-color:#e1e5ef;box-shadow:0 5px 24px #2533520a}.panel-title h2{font-size:16px}.pill{background:#eeecff;color:#5148ba}
+.kpi{box-shadow:0 4px 16px #2533520b}.kpi:first-child{background:#202d47;border-color:#202d47}.kpi:first-child span{color:#c6d1e5}.kpi:first-child strong{color:#fff}.kpi.paid{background:#efedff;border-color:#ded9ff}.kpi.paid strong{color:#5145c6}.kpi:last-child{background:#fff1e4;border-color:#f2dfcc}.kpi:last-child strong{color:#9a4b1d}
+.donut{background:conic-gradient(#6258df 0deg var(--angle,0deg),#f5dfc9 var(--angle,0deg) 360deg);box-shadow:none}.donut:before{inset:23%}.sq{background:#6258df}.sq.light{background:#f5dfc9;border:1px solid #dfb28a}.legend{flex-wrap:wrap}.price-row{border-bottom-color:#edf0f5}.price-row:first-child{border-left-color:#6258df}.price-row:nth-child(2){border-left-color:#4589c6}.price-row:nth-child(3){border-left-color:#dc9354}.price-row:nth-child(4){border-left-color:#bb75a9}.overview .price-list{scrollbar-color:#c5c9dd transparent;max-height:260px}.overview .price-list::-webkit-scrollbar-thumb{background:#c5c9dd}
+.timeline thead th,.timeline thead th:first-child{background:#e9edf5;color:#465571}.timeline .now{background:#ddd9fc!important;color:#493dba!important}.timeline tr td:first-child{background:#fafbfe}.timeline tr:nth-child(even) td:not(:first-child){background:#fafbfe}.timeline .paycell{border-radius:11px;font-size:18px;font-weight:800;width:38px;height:38px;min-width:38px;min-height:38px}.timeline .paycell.done{background:#5951d8;border:1px solid #5951d8;color:#fff;box-shadow:0 3px 7px #5951d82b}.timeline .paycell:not(.done){background:#fff4e8;border:1px solid #e8bc91;color:#a65b25;box-shadow:none}.timeline .paycell:not(.done)::first-letter{font-weight:600}.timeline .total-row td,.timeline .total-row td:first-child{background:#e9edf5;color:#344360}.cellamt{color:#59667b}.payment button{background:#fff4e8;border-color:#e8bc91;color:#9a4b1d}.payment button.done{background:#5951d8;border-color:#5951d8;color:white}.timeline-panel .legend .sq.light{background:#fff4e8;border-color:#e8bc91}.field input{border-color:#d9deeb}.close{background:#eef0f6}dialog{box-shadow:0 15px 70px #202d4736}dialog::backdrop{background:#202d4777}
+@media(max-width:740px){.overview .price-list{max-height:none;overflow:visible;padding-right:0}.overview{align-items:center;gap:12px}.timeline .paycell{width:38px;height:38px;min-width:38px;min-height:38px}.kpi{padding:13px 8px}.panel{padding:14px;border-radius:19px}.timeline-scroll{max-height:390px}}
+/* Atelier 2026 — double hairline corners, restrained accents */
+:root{--line:#e2e5ef;--radius:22px}
+body{background:radial-gradient(ellipse at 95% 0%,#e9e5ff 0,transparent 36%),radial-gradient(ellipse at 0% 52%,#e8edf8 0,transparent 40%),#f3f5fa}
+.panel,.kpi,dialog{position:relative;isolation:isolate;--corner:#8c84ce;--inner:#c1bae9;--corner-size:43px;--inner-size:27px;--corner-gap:6px;--inner-gap:11px}
+.panel::before,.panel::after,.kpi::before,.kpi::after,dialog::before,dialog::after{content:"";position:absolute;pointer-events:none;z-index:2;inset:var(--corner-gap);border-radius:inherit;background:linear-gradient(var(--corner),var(--corner)) right top/var(--corner-size) 1px no-repeat,linear-gradient(var(--corner),var(--corner)) right top/1px var(--corner-size) no-repeat,linear-gradient(var(--corner),var(--corner)) left bottom/var(--corner-size) 1px no-repeat,linear-gradient(var(--corner),var(--corner)) left bottom/1px var(--corner-size) no-repeat;border-radius:0;opacity:.65}
+.panel::after,.kpi::after,dialog::after{inset:var(--inner-gap);background:linear-gradient(var(--inner),var(--inner)) right top/var(--inner-size) .5px no-repeat,linear-gradient(var(--inner),var(--inner)) right top/.5px var(--inner-size) no-repeat,linear-gradient(var(--inner),var(--inner)) left bottom/var(--inner-size) .5px no-repeat,linear-gradient(var(--inner),var(--inner)) left bottom/.5px var(--inner-size) no-repeat;opacity:.8}
+.panel{padding:22px;box-shadow:0 8px 28px #28365a08,0 1px 3px #28365a08}
+.kpi{--corner-size:20px;--inner-size:11px;--corner-gap:5px;--inner-gap:8px;padding-bottom:18px}
+.kpi:first-child{--corner:#b8c9e9;--inner:#8093b7;background:linear-gradient(125deg,#202d47,#303b5b)}
+.kpi:last-child{--corner:#c99971;--inner:#d9b99f}
+.panel-title h2{display:flex;align-items:center;gap:8px;letter-spacing:-.035em}
+.panel-title h2::before{content:"";width:3px;height:15px;border-radius:4px;background:linear-gradient(#8177eb,#b9b2f4)}
+.panel-title{margin-bottom:17px}.pill{margin-right:6px;letter-spacing:.02em}
+.donut{box-shadow:0 5px 15px #6258df0d}.donut::before{box-shadow:0 0 0 1px #fff8}
+.price-row{border-left-width:2px!important;padding-left:9px!important}.price-name{white-space:normal;overflow:visible;line-height:1.25}.price-line{font-variant-numeric:tabular-nums}.overview .price-list{max-height:230px;overflow:auto;scrollbar-color:#c4bfea transparent}
+.timeline-scroll{border-color:#e6e9f2;border-radius:13px}.timeline thead th,.timeline thead th:first-child{background:#edf0f7}.timeline .now{background:#e5e0ff!important}.timeline .paycell{transition:transform .15s,box-shadow .15s}.timeline .paycell:active{transform:scale(.92)}.timeline .paycell:not(.done){background:#fff7ee;border-color:#e9c8aa}.timeline .paycell.done{background:linear-gradient(145deg,#7368e7,#5148cf)}
+.bottom .btn{border-radius:10px;box-shadow:0 2px 7px #28365a07}.details summary{padding:3px 5px}.field input:focus{border-color:#8177e4}.close{background:#edf0f7}.field input{border-color:#e0e3ee}dialog::backdrop{background:#202d4770;backdrop-filter:blur(3px)}
+@media(max-width:740px){.panel{padding:18px 14px;--corner-size:34px;--inner-size:19px}.kpi{padding:13px 8px 16px}.overview .price-list{max-height:210px;overflow:auto}.panel-title{margin-bottom:14px}.kpi strong{font-variant-numeric:tabular-nums}}
+@media(prefers-reduced-motion:reduce){.timeline .paycell{transition:none}}
+
+/* Rounded refinement */
+.head h1{text-decoration:underline;text-decoration-color:#8177cf;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-skip-ink:auto;margin-bottom:7px}
+.kpi::before,.kpi::after{content:none!important}
+.kpi{outline:none;border:1px solid #d5d0eb;box-shadow:0 3px 12px #25335209}
+.kpi:first-child{border-color:#7887a5}.kpi.paid{border-color:#bdb5ed}.kpi:last-child{border-color:#e0bc99}
+.panel::before,dialog::before,.panel::after,dialog::after{inset:auto;background:none;box-sizing:border-box;opacity:1;border:0;border-radius:0}
+/* Two rounded corner strokes at each diagonal corner, via SVG backgrounds. */
+.panel::before,dialog::before{inset:5px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cpath d='M1 1 H29 Q43 1 43 15 V43' fill='none' stroke='%238c84ce' stroke-opacity='.68' stroke-width='.85' stroke-linecap='round'/%3E%3Cpath d='M15 6 H27 Q38 6 38 17 V29' fill='none' stroke='%23aaa2de' stroke-opacity='.8' stroke-width='.55' stroke-linecap='round'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg transform='rotate(180 22 22)'%3E%3Cpath d='M1 1 H29 Q43 1 43 15 V43' fill='none' stroke='%238c84ce' stroke-opacity='.68' stroke-width='.85' stroke-linecap='round'/%3E%3Cpath d='M15 6 H27 Q38 6 38 17 V29' fill='none' stroke='%23aaa2de' stroke-opacity='.8' stroke-width='.55' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");background-position:right top,left bottom;background-repeat:no-repeat;background-size:44px 44px}
+.panel::after,dialog::after{content:none}
+@media(max-width:740px){.panel::before,dialog::before{background-size:37px 37px}}
+
+/* Independent touch zones; the fixed product column controls vertical row scrolling. */
+.overview{grid-template-columns:minmax(0,46%) minmax(0,1fr);gap:14px;align-items:center}
+.overview>div:first-child{min-width:0}.donut{max-width:300px;width:100%}
+.overview .price-list{display:block;min-width:0;height:clamp(145px,43vw,240px);max-height:none;overflow-y:scroll;overflow-x:hidden;align-self:center;touch-action:pan-y;overscroll-behavior:contain;padding:0 5px 0 0;scrollbar-width:thin}
+.price-row{padding:8px 0;min-height:64px}.price-name{font-size:clamp(13px,3.6vw,17px);font-weight:730}.price-line{font-size:clamp(13px,3.5vw,17px);line-height:1.3}.price-line em{display:block;font-size:clamp(11px,2.9vw,13px);margin-top:2px}.price-note{font-size:11px;margin-top:2px}
+.timeline-scroll{height:auto;max-height:326px;overflow: auto;touch-action:pan-x pan-y;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c4bfea transparent}
+.timeline th,.timeline td{width:83px;min-width:83px;max-width:83px;height:76px;touch-action:pan-x}
+.timeline th:first-child,.timeline td:first-child{width:136px;min-width:136px;max-width:136px;touch-action:pan-y}
+.timeline thead th{height:40px;font-size:12px}.timeline .pname{font-size:14px}.timeline .psub{font-size:11px;white-space:normal;line-height:1.25}.timeline .cellamt{font-size:12px;margin-top:4px}.timeline .paycell{width:42px;height:42px;min-width:42px;min-height:42px;font-size:22px;touch-action:pan-x}.timeline .total-row td{font-size:12px;height:40px}
+@media(max-width:740px){.overview{gap:11px}.overview .price-list{height:clamp(142px,43vw,230px)}.timeline th:first-child,.timeline td:first-child{width:118px;min-width:118px;max-width:118px}.timeline th,.timeline td{width:74px;min-width:74px;max-width:74px}.timeline .pname{font-size:13px}.timeline .psub{font-size:10px}.timeline .total-row td{font-size:11px}.panel-title h2{font-size:17px}.donut-center strong{font-size:clamp(25px,8vw,40px)}}
+
+/* Bound touch scrolling: no Safari rubber-band inside the calendar. */
+.timeline-scroll{overscroll-behavior:none; -webkit-overflow-scrolling:auto; overflow-anchor:none; touch-action:none; scroll-behavior:auto; isolation:isolate}
+.timeline-scroll .timeline,.timeline-scroll .timeline th,.timeline-scroll .timeline td,.timeline-scroll .paycell{touch-action:none}
+.timeline thead th{position:sticky;top:0;z-index:4;background:#edf0f7}
+.timeline thead th:first-child{position:sticky;top:0;left:0;z-index:6;background:#edf0f7}
+.timeline tbody td:first-child{position:sticky;left:0;z-index:3;background:#fff}
+.timeline tbody .total-row td:first-child{background:#e8ebf5}
+.overview .price-list{overscroll-behavior:none;-webkit-overflow-scrolling:auto;touch-action:none}
+
+/* V21: balanced summary typography and four visible product rows */
+.kpi{display:flex;flex-direction:column;justify-content:center;gap:5px;min-height:76px}
+.kpi span{display:block;font-size:12px;line-height:1.25;font-weight:650;letter-spacing:0}
+.kpi strong{margin:0;font-size:clamp(16px,2.4vw,25px);line-height:1.2;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.overview .price-list{height:200px;max-height:200px}
+.overview .price-row{height:50px;min-height:50px;padding:5px 0;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.price-name{font-size:14px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.price-line{font-size:14px;line-height:1.15;margin-top:3px}
+.timeline-scroll{max-height:282px}
+.timeline tbody tr:not(.total-row) td{height:60px;padding:4px 5px}
+.timeline tbody tr:not(.total-row) td:first-child{padding:5px 7px}
+.timeline thead th{height:40px}
+.timeline .paycell{width:34px;height:34px;min-width:34px;min-height:34px;font-size:19px;padding:0}
+.timeline .cellamt{font-size:11px;line-height:1.1;margin-top:3px}
+.timeline .pname{font-size:12px;line-height:1.15}
+.timeline .psub{font-size:10px;line-height:1.15;margin-top:3px}
+@media(max-width:740px){
+.kpi{padding:10px 7px;min-height:72px;gap:6px}
+.kpi span{font-size:clamp(10px,2.8vw,12px)}
+.kpi strong{font-size:clamp(12px,3.65vw,18px)}
+.overview .price-list{height:168px;max-height:168px}
+.overview .price-row{height:42px;min-height:42px;padding:3px 0}
+.price-name,.price-line{font-size:clamp(11px,3.15vw,14px)}
+.timeline-scroll{max-height:246px}
+.timeline thead th{height:36px;padding:5px}
+.timeline tbody tr:not(.total-row) td{height:52px;padding:3px 4px}
+.timeline tbody tr:not(.total-row) td:first-child{padding:4px 7px}
+.timeline .paycell{width:30px;height:30px;min-width:30px;min-height:30px;font-size:17px;border-radius:8px}
+.timeline .cellamt{font-size:10px;margin-top:2px}
+.timeline .pname{font-size:11px}.timeline .psub{font-size:9px}
+}
+
+/* V22: matching separated product color markers */
+.overview .price-row{position:relative;border-left:0!important;padding-left:11px!important}
+.overview .price-row::before,.timeline tbody tr:not(.total-row) td:first-child::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:2px;border-radius:2px;background:var(--product-color)}
+.timeline tbody tr:not(.total-row) td:first-child::before{left:4px;top:5px;bottom:5px}
+.timeline tbody tr:not(.total-row) td:first-child{padding-left:12px}
+.overview .price-row:nth-child(4n+1),.timeline tbody tr:not(.total-row):nth-child(4n+1){--product-color:#6258df}
+.overview .price-row:nth-child(4n+2),.timeline tbody tr:not(.total-row):nth-child(4n+2){--product-color:#4589c6}
+.overview .price-row:nth-child(4n+3),.timeline tbody tr:not(.total-row):nth-child(4n+3){--product-color:#dc9354}
+.overview .price-row:nth-child(4n+4),.timeline tbody tr:not(.total-row):nth-child(4n+4){--product-color:#bb75a9}
+
+.timeline-panel .panel-title .date{margin:0;text-align:right;white-space:nowrap;font-size:12px;font-weight:500;flex-shrink:0}
+@media(max-width:360px){.timeline-panel .panel-title .date{font-size:11px}.timeline-panel .panel-title{gap:5px}}
+/* V24: fixed monthly totals; four product rows between header and footer */
+.timeline tfoot td{position:sticky;bottom:0;z-index:4;background:#e9edf5!important;color:#344360;height:30px;padding:3px 4px;font-size:11px;font-weight:650;line-height:1.15;border-top:1px solid #d9deeb;box-shadow:0 -2px 4px #202d4708}
+.timeline tfoot td:first-child{left:0;bottom:0;z-index:6;background:#e9edf5!important;padding:3px 7px}
+.timeline .total-row td{height:30px;font-size:11px;font-weight:650}
+.timeline-scroll{max-height:352px}
+@media(max-width:740px){.timeline-scroll{max-height:276px}.timeline tbody tr:not(.total-row) td{height:52px}.timeline .pname{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.timeline .psub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.timeline tfoot td,.timeline .total-row td{height:30px;font-size:10px;font-weight:650}}
+.archive-note{font-size:12px;color:var(--muted);margin:10px 5px}.archive-product{margin-top:10px;border-top:1px solid var(--line);padding:10px 4px}.archive-product summary{font-size:12px}.archive-product .detail-heading{margin-top:8px}.archive-total{color:var(--muted);font-weight:500}.timeline-empty{padding:16px;text-align:center;color:var(--muted)}
+.price-name-line{display:flex;align-items:center;gap:4px}.price-name-line .price-name{flex:1;min-width:0}.edit-pencil{border:0;background:transparent;color:var(--ink);padding:6px;min-width:30px;font-size:17px;line-height:1}
+</style></head><body><main>
+<header class="head"><div><div class="eyebrow" data-i18n="eyebrow">Kişisel finans paneli</div><h1 data-i18n="app">Taksit Takibim</h1></div><div class="head-actions"><div class="language-switch" role="group" aria-label="Dil / Sprache"><button class="langbtn selected" id="langTr" type="button" aria-pressed="true">TR</button><button class="langbtn" id="langDe" type="button" aria-pressed="false">DE</button></div><button class="btn primary" id="add" data-i18n="add">＋ Yeni ürün</button></div></header>
+<section class="kpis" aria-label="Borç özeti"><div class="kpi"><span data-i18n="total">Toplam borç</span><strong id="total">—</strong></div><div class="kpi paid"><span data-i18n="paid">Ödenen</span><strong id="paid">—</strong></div><div class="kpi"><span data-i18n="remaining">Kalan borç</span><strong id="remaining">—</strong></div></section>
+<div class="top"><section class="panel"><div class="panel-title"><h2 data-i18n="distribution">Borç dağılımı</h2><span class="pill" data-i18n="live">Canlı</span></div><div class="overview"><div><div class="donut" id="donut" role="img" aria-label="Borç dağılımı"><div class="donut-center"><strong id="percent">—</strong><small data-i18n="paidSmall">ödendi</small></div></div></div><div class="price-list" id="priceList"></div></div></section>
+</div>
+
+<section class="panel timeline-panel"><div class="panel-title"><h2 data-i18n="installments">Taksit durumu</h2><div class="date" id="today">—</div></div><div class="timeline-scroll" id="timelineScroll"><table class="timeline" id="calendar"></table></div></section>
+<details class="panel details"><summary id="detailTitle">Tüm taksit ayrıntıları</summary><div id="detailList"></div></details>
+<details class="panel details" id="archivePanel"><summary id="archiveTitle"></summary><div id="archiveList"></div></details>
+<div class="bottom"><button class="btn smol" id="export" data-i18n="export">↧ Yedek indir</button><button class="btn smol" id="import" data-i18n="import">↥ Yedek yükle</button><input id="importFile" type="file" accept=".json,application/json"><button class="btn smol ghost" id="reset" data-i18n="reset">Ödeme işaretlerini sıfırla</button></div>
+
+</main>
+<dialog id="editor"><form id="form"><div class="modalhead"><h2 id="formTitle">Yeni ürün ekle</h2><button class="close" type="button" id="close" aria-label="Kapat">✕</button></div><div class="fields"><div class="field full"><label for="name" data-i18n="name">Ürün adı</label><input id="name" name="name" required maxlength="60" placeholder="Örn. Apple Watch"></div><div class="field"><label for="firstDate" data-i18n="firstDate">İlk taksit tarihi</label><input type="date" id="firstDate" name="firstDate" required></div><div class="field"><label for="count" data-i18n="count">Taksit sayısı</label><input type="number" id="count" name="count" min="1" max="120" step="1" required></div><div class="field"><label for="amount" data-i18n="monthly">Aylık taksit (€)</label><input type="number" id="amount" name="amount" min="0.01" max="100000" step="0.01" inputmode="decimal" required></div><div class="field"><label for="firstAmount" data-i18n="firstAmount">İlk taksit farklıysa (€)</label><input type="number" id="firstAmount" name="firstAmount" min="0.01" max="100000" step="0.01" inputmode="decimal" placeholder="Opsiyonel"></div><div class="field full"><label for="totalAmount" data-i18n="totalPrice">Toplam fiyat (€)</label><input id="totalAmount" type="number" min="0.01" step="0.01" inputmode="decimal"></div><div class="field full"><small data-i18n="formHelp">Toplam fiyat, girdiğin taksitlerden otomatik hesaplanır. Her ay aynı gün ödeme planlanır.</small></div></div><p class="form-error" id="error" role="alert"></p><div class="modalactions"><button class="btn danger" id="delete" data-i18n="delete" type="button" hidden>Ürünü sil</button><div class="right"><button class="btn" id="cancel" data-i18n="cancel" type="button">Vazgeç</button><button class="btn primary" type="submit" data-i18n="save">Kaydet</button></div></div></form></dialog>
+<script>
+'use strict';
+const TRANSLATIONS={
+tr:{eyebrow:'Kişisel finans paneli',app:'Taksit Takibim',add:'＋ Yeni ürün',distribution:'Borç dağılımı',live:'Canlı',paidSmall:'ödendi',total:'Toplam borç',paid:'Ödenen',remainingShort:'Kalan',remaining:'Kalan borç',installments:'Taksit durumu',help:'Aylar ortak · görünüm geçen aydan başlar · sağa/sola kaydır ↔ · kutuya dokunarak değiştir',paidStatus:'Ödendi',pending:'Bekliyor',export:'↧ Yedek indir',import:'↥ Yedek yükle',reset:'Ödeme işaretlerini sıfırla',footer1:'Ödemeler banka hesabından doğrulanmaz. Ödeme günü geldiğinde otomatik olarak “ödendi” kabul edilir; gerektiğinde kutulara dokunarak düzeltebilirsin.',footer2:'Veriler yalnızca bu tarayıcıda saklanır; cihazlar arasında eşitlenmez. Düzenli yedek al. Ana ekrana eklemek için Safari’de Paylaş → Ana Ekrana Ekle yolunu kullan.',name:'Ürün adı',firstDate:'İlk taksit tarihi',count:'Taksit sayısı',monthly:'Aylık taksit (€)',firstAmount:'İlk taksit farklıysa (€)',formHelp:'Toplam fiyat, girdiğin taksitlerden otomatik hesaplanır. Her ay aynı gün ödeme planlanır.',delete:'Ürünü sil',cancel:'Vazgeç',save:'Kaydet',current:'Güncel',empty:'Henüz ürün yok.',month:'ay',firstPayment:'İlk ödeme',productMonth:'ÜRÜN / AY',monthlyTotal:'AYLIK TOPLAM',installment:'taksit',details:'Tüm taksit ayrıntıları',edit:'Ürünü düzenle',new:'Yeni ürün ekle',error:'Bilgileri kontrol et: tarih, taksit sayısı ve tutar geçerli olmalı.',limit:'En fazla 100 ürün eklenebilir.',confirmDelete:'ürünü ve tüm taksitleri silinsin mi?',confirmReset:'Elle değiştirdiğin ödeme işaretleri sıfırlansın mı? Tarih bazlı otomatik takip devam eder.',confirmImport:'Yedekteki ürünler ve ödemeler mevcut verilerin yerine yüklensin mi?',oldImported:'Eski ödeme işaretleri aktarıldı.',invalidBackup:'Bu dosya geçerli bir taksit yedeği değil.',saveError:'Bu tarayıcı kayıt yapamadı. Yedek dosyası indirmeni öneririm.'},
+de:{eyebrow:'Persönliche Finanzübersicht',app:'Taksit Takibim',add:'＋ Neues Produkt',distribution:'Schuldenübersicht',live:'Aktuell',paidSmall:'bezahlt',total:'Gesamtschuld',paid:'Bezahlt',remainingShort:'Offen',remaining:'Restschuld',installments:'Ratenübersicht',help:'Gemeinsame Monatsübersicht · startet beim Vormonat · nach links/rechts wischen ↔ · Zahlungen antippen',paidStatus:'Bezahlt',pending:'Ausstehend',export:'↧ Backup herunterladen',import:'↥ Backup importieren',reset:'Zahlungsmarkierungen zurücksetzen',footer1:'Zahlungen werden nicht mit deinem Bankkonto abgeglichen. Fällige Raten gelten automatisch als bezahlt; du kannst sie durch Antippen korrigieren.',footer2:'Daten werden nur in diesem Browser gespeichert und nicht zwischen Geräten synchronisiert. Bitte regelmäßig ein Backup erstellen. Zum Home-Bildschirm über Safari: Teilen → Zum Home-Bildschirm.',name:'Produktname',firstDate:'Datum der ersten Rate',count:'Anzahl der Raten',monthly:'Monatliche Rate (€)',firstAmount:'Abweichende erste Rate (€)',formHelp:'Der Gesamtpreis wird automatisch aus den Raten berechnet. Die weiteren Raten werden monatlich am gleichen Tag eingeplant.',delete:'Produkt löschen',cancel:'Abbrechen',save:'Speichern',current:'Stand',empty:'Noch keine Produkte vorhanden.',month:'mtl.',firstPayment:'Erste Rate',productMonth:'PRODUKT / MONAT',monthlyTotal:'MONATSSUMME',installment:'Raten',details:'Alle Ratendetails',edit:'Produkt bearbeiten',new:'Neues Produkt hinzufügen',error:'Bitte Datum, Ratenanzahl und Betrag prüfen.',limit:'Maximal 100 Produkte möglich.',confirmDelete:'und alle zugehörigen Raten löschen?',confirmReset:'Manuelle Zahlungsmarkierungen zurücksetzen? Die automatische Datumsprüfung bleibt aktiv.',confirmImport:'Produkte und Zahlungen durch die Daten aus dem Backup ersetzen?',oldImported:'Alte Zahlungsmarkierungen wurden importiert.',invalidBackup:'Dies ist keine gültige Ratensicherung.',saveError:'Der Browser konnte Daten nicht speichern. Bitte ein Backup herunterladen.'}
+};
+Object.assign(TRANSLATIONS.tr,{archive:"Tamamlanan ürünler",archiveNote:"Ödeme geçmişi korunur. Bir ödemeyi geri almak için ilgili taksite dokun.",noArchive:"Henüz tamamlanan ürün yok.",noActive:"Aktif taksit kalmadı.",archiveTotal:"Toplam ödenen"});
+Object.assign(TRANSLATIONS.de,{archive:"Abgeschlossene Produkte",archiveNote:"Der Zahlungsverlauf bleibt erhalten. Tippe auf eine Rate, um sie rückgängig zu machen.",noArchive:"Noch keine abgeschlossenen Produkte.",noActive:"Keine aktiven Raten.",archiveTotal:"Insgesamt bezahlt"});
+Object.assign(TRANSLATIONS.tr,{totalPrice:"Toplam fiyat (€)",formHelp:"Toplam fiyatı değiştirirsen aylık ve ilk taksit yeniden hesaplanır. Taksit sayısı veya tutar değişirse toplam güncellenir.",archive:"Arşiv · Tamamlanan ürünler",paidLimit:"Ödenmiş taksitler silinemez. Önce ödeme işaretini düzelt.",confirmEdit:"Tutarlar ve tarihler tüm taksitlerde yeniden hesaplanacak. Ödeme işaretleri korunacak. Devam?"});
+Object.assign(TRANSLATIONS.de,{totalPrice:"Gesamtpreis (€)",formHelp:"Bei Änderung des Gesamtpreises werden Monatsrate und erste Rate neu berechnet. Anzahl oder Ratenbetrag ändern die Summe.",archive:"Archiv · Abgeschlossene Produkte",paidLimit:"Bezahlte Raten können nicht entfernt werden. Korrigiere zuerst den Zahlungsstatus.",confirmEdit:"Beträge und Termine aller Raten werden neu berechnet. Zahlungsmarkierungen bleiben erhalten. Fortfahren?"});
+let language=localStorage.getItem('taksit-ui-language')==='de'?'de':'tr';
+const t=key=>TRANSLATIONS[language][key]||key;
+let datefmt,monthfmt;
+function setLanguage(next){language=next;try{localStorage.setItem('taksit-ui-language',next)}catch(e){};document.documentElement.lang=next;datefmt=new Intl.DateTimeFormat(next==='de'?'de-DE':'tr-TR',{day:'numeric',month:'long',year:'numeric'});monthfmt=new Intl.DateTimeFormat(next==='de'?'de-DE':'tr-TR',{month:'short',year:'2-digit'});document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));for(const x of ['tr','de']){const btn=document.getElementById('lang'+x[0].toUpperCase()+x.slice(1));btn.classList.toggle('selected',x===next);btn.setAttribute('aria-pressed',String(x===next))}document.getElementById('name').placeholder=next==='de'?'z. B. Apple Watch':'Örn. Apple Watch';document.getElementById('firstAmount').placeholder=next==='de'?'Optional':'Opsiyonel';document.getElementById('close').setAttribute('aria-label',next==='de'?'Schließen':'Kapat');render()}
+const STORE='apple-taksit-modern-v1',OLD='apple-taksit-overrides-v2';
+const seed=[];
+const $=id=>document.getElementById(id),eur=new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'});
+const money=c=>eur.format(c/100),escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{let d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const dateOf=str=>{const [y,m,d]=str.split('-').map(Number);return new Date(y,m-1,d)};
+const ym=d=>d.getFullYear()*12+d.getMonth();
+const monthDate=(str,i)=>{const d=dateOf(str),y=d.getFullYear(),m=d.getMonth();const lastDay=new Date(y,m+i+1,0).getDate();return new Date(y,m+i,Math.min(d.getDate(),lastDay));};
+const valid=p=>p&&typeof p.id==='string'&&/^[\w-]{1,64}$/.test(p.id)&&typeof p.name==='string'&&p.name.length>0&&p.name.length<=60&&/^\d{4}-\d{2}-\d{2}$/.test(p.firstDate)&&!Number.isNaN(dateOf(p.firstDate).getTime())&&dateOf(p.firstDate).getFullYear()>=2000&&dateOf(p.firstDate).getFullYear()<=2090&&Number.isInteger(p.count)&&p.count>=1&&p.count<=120&&Number.isInteger(p.monthly)&&p.monthly>0&&p.monthly<=10000000&&Number.isInteger(p.first)&&p.first>0&&p.first<=10000000;
+let state={products:structuredClone(seed),overrides:{}};
+try{const saved=JSON.parse(localStorage.getItem(STORE)||'null');if(saved&&Array.isArray(saved.products)&&saved.products.length<=100&&saved.products.every(valid)&&saved.overrides&&typeof saved.overrides==='object'&&!Array.isArray(saved.overrides))state={products:saved.products,overrides:saved.overrides};else{const old=JSON.parse(localStorage.getItem(OLD)||'{}');if(old&&typeof old==='object'&&!Array.isArray(old))state.overrides=old;}}catch(e){}
+function save(){try{localStorage.setItem(STORE,JSON.stringify(state));return true}catch(e){alert(t('saveError'));return false}}
+function payments(){return state.products.flatMap(p=>Array.from({length:p.count},(_,i)=>({id:p.id+'-'+i,product:p.id,name:p.name,index:i+1,amount:i===0?p.first:p.monthly,date:monthDate(p.firstDate,i)})))}
+function paid(p){return typeof state.overrides[p.id]==='boolean'?state.overrides[p.id]:p.date<=today()}
+function status(id){const p=payments().find(q=>q.id===id);if(p){state.overrides[id]=!paid(p);save();render()}}
+function monthScope(all){if(!all.length)return[];let min=Math.min(...all.map(p=>ym(p.date))),max=Math.max(...all.map(p=>ym(p.date)));return Array.from({length:max-min+1},(_,i)=>{const n=min+i;return new Date(Math.floor(n/12),n%12,1)})}
+function render(){const all=payments(),total=all.reduce((s,p)=>s+p.amount,0),already=all.filter(paid).reduce((s,p)=>s+p.amount,0),remaining=total-already,pct=total?100*already/total:0;
+$('today').textContent=datefmt.format(today());$('total').textContent=money(total);$('paid').textContent=money(already);$('remaining').textContent=money(remaining);$('percent').textContent=pct.toLocaleString(language==='de'?'de-DE':'tr-TR',{maximumFractionDigits:1})+'%';$('donut').style.setProperty('--angle',pct*3.6+'deg');$('donut').setAttribute('aria-label',money(already)+' '+t('paidSmall')+', '+money(remaining)+' '+t('remainingShort').toLowerCase());
+const completed=state.products.filter(p=>all.filter(q=>q.product===p.id).every(paid)), completedIds=new Set(completed.map(p=>p.id)), active=state.products.filter(p=>!completedIds.has(p.id)), activePayments=all.filter(q=>!completedIds.has(q.product));
+const color=p=>['#6258df','#4589c6','#dc9354','#bb75a9'][state.products.indexOf(p)%4];
+const listTop=$('priceList').scrollTop;
+$('priceList').innerHTML=active.length?active.map(p=>{const productTotal=p.first+p.monthly*(p.count-1);return `<div class="price-row" style="--product-color:${color(p)}"><div class="price-name-line"><div class="price-name" title="${escapeHTML(p.name)}">${escapeHTML(p.name)}</div><button class="edit-pencil" data-edit="${p.id}" aria-label="${t('edit')}">✎</button></div><div class="price-line">${money(productTotal)}</div></div>`}).join(''):'<p class="empty">'+t(state.products.length?'noActive':'empty')+'</p>';
+$('priceList').scrollTop=listTop;
+const now=today();
+const scroller=$('timelineScroll');const prevScroll=scroller.scrollLeft;const prevTop=scroller.scrollTop;const autoMonth=ym(now);const autoPosition=window.__timelineAutoMonth!==autoMonth;const ms=monthScope(activePayments);let html='<thead><tr><th>'+t('productMonth')+'</th>'+ ms.map(d=>`<th class="${ym(d)===ym(now)?'now':''}">${monthfmt.format(d)}</th>`).join('')+'</tr></thead><tbody>';for(const p of active){const sub=all.filter(q=>q.product===p.id),map=new Map(sub.map(q=>[ym(q.date),q]));html+=`<tr style="--product-color:${color(p)}"><td><div class="pname">${escapeHTML(p.name)}</div><div class="psub">${p.count} × ${money(p.monthly)} ${t('month')}</div></td>`+ms.map(d=>{const q=map.get(ym(d));return q?`<td><button data-pay="${q.id}" class="paycell ${paid(q)?'done':''}" title="${datefmt.format(q.date)} · ${money(q.amount)}" aria-pressed="${paid(q)}" aria-label="${escapeHTML(p.name)} ${datefmt.format(q.date)} ${paid(q)?t('paidSmall'):t('pending')}">${paid(q)?'✓':'–'}</button><div class="cellamt">${(q.amount/100).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}</div></td>`:'<td></td>'}).join('')+'</tr>'}html+=`</tbody><tfoot><tr class="total-row"><td>${t('monthlyTotal')}</td>`+ms.map(d=>`<td>${money(activePayments.filter(q=>ym(q.date)===ym(d)).reduce((s,q)=>s+q.amount,0))}</td>`).join('')+'</tr></tfoot>';$('calendar').innerHTML=active.length?html:`<tbody><tr><td class="timeline-empty">${t(state.products.length?'noActive':'empty')}</td></tr></tbody>`;
+if(autoPosition){
+ window.__timelineAutoMonth=autoMonth;
+ requestAnimationFrame(()=>{
+  const targetMonth=autoMonth-1;
+  const index=ms.findIndex(d=>ym(d)>=targetMonth);
+  const headers=$('calendar').querySelectorAll('thead th');
+  const target=headers[(index>=0?index:0)+1];
+  if(target)scroller.scrollLeft=Math.max(0,target.offsetLeft-headers[0].offsetWidth);
+ });
+}else{scroller.scrollLeft=prevScroll;}scroller.scrollTop=prevTop;
+$('detailTitle').textContent=t('details')+' ('+activePayments.length+')';$('detailList').innerHTML=active.map(p=>{const sub=all.filter(q=>q.product===p.id);return `<div class="detail-group"><div class="detail-heading">${escapeHTML(p.name)} · ${money(sub.reduce((s,q)=>s+q.amount,0))}</div>${sub.map(q=>`<div class="payment"><span>${q.index}/${p.count} · ${datefmt.format(q.date)}</span><b>${money(q.amount)}</b><button data-pay="${q.id}" class="${paid(q)?'done':''}">${paid(q)?'✓ '+t('paidStatus'):t('pending')}</button></div>`).join('')}</div>`}).join('');
+const openIds=new Set([...$('archiveList').querySelectorAll('details[open]')].map(el=>el.dataset.archiveId));
+$('archiveTitle').textContent=t('archive')+' ('+completed.length+')';
+$('archiveList').innerHTML=completed.length?`<p class="archive-note">${t('archiveNote')} · ${t('archiveTotal')}: ${money(all.filter(q=>completedIds.has(q.product)).reduce((n,q)=>n+q.amount,0))}</p>`+completed.map(p=>{const sub=all.filter(q=>q.product===p.id);return `<details class="archive-product" data-archive-id="${p.id}" ${openIds.has(p.id)?'open':''}><summary>${escapeHTML(p.name)} · ${money(sub.reduce((n,q)=>n+q.amount,0))} ✓</summary><button class="btn smol" data-edit="${p.id}">✎ ${t('edit')}</button>${sub.map(q=>`<div class="payment"><span>${q.index}/${p.count} · ${datefmt.format(q.date)}</span><b>${money(q.amount)}</b><button data-pay="${q.id}" class="done">✓ ${t('paidStatus')}</button></div>`).join('')}</details>`}).join(''):`<p class="archive-note">${t('noArchive')}</p>`;
+}
+let editing=null;
+function openEditor(id=null){editing=id;const p=state.products.find(p=>p.id===id);$('formTitle').textContent=p?t('edit'):t('new');$('name').value=p?.name||'';$('firstDate').value=p?.firstDate||new Date().toLocaleDateString('en-CA');$('count').value=p?.count||10;$('amount').value=p?(p.monthly/100).toFixed(2):'';$('firstAmount').value=p&&p.first!==p.monthly?(p.first/100).toFixed(2):'';syncTotal();$('delete').hidden=!p;$('error').textContent='';$('editor').showModal()}
+function syncTotal(){const n=Number($('count').value),m=Math.round(Number($('amount').value)*100),f=$('firstAmount').value?Math.round(Number($('firstAmount').value)*100):m;$('totalAmount').value=m>0&&n>0?((f+(n-1)*m)/100).toFixed(2):'';}
+for(const key of ['count','amount','firstAmount'])$(key).addEventListener('input',syncTotal);
+$('totalAmount').addEventListener('input',()=>{const n=Number($('count').value),total=Math.round(Number($('totalAmount').value)*100);if(!Number.isInteger(n)||n<1||total<n)return;const m=Math.floor(total/n),f=total-m*(n-1);$('amount').value=(m/100).toFixed(2);$('firstAmount').value=f===m?'':(f/100).toFixed(2);});
+function closeEditor(){$('editor').close()}
+$('add').onclick=()=>openEditor();$('close').onclick=$('cancel').onclick=closeEditor;
+$('form').onsubmit=e=>{e.preventDefault();const name=$('name').value.trim(),firstDate=$('firstDate').value,count=Number($('count').value),monthly=Math.round(Number($('amount').value.replace(',','.'))*100),first=$('firstAmount').value.trim()?Math.round(Number($('firstAmount').value.replace(',','.'))*100):monthly;const p={id:editing||'custom_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,7),name,firstDate,count,monthly,first};if(!valid(p)){$('error').textContent=t('error');return}if(editing){const i=state.products.findIndex(x=>x.id===editing);if(i<0)return;const old=state.products[i], prior=payments().filter(q=>q.product===p.id);if(prior.some(q=>q.index>p.count&&paid(q))){$('error').textContent=t('paidLimit');return}if(['count','monthly','first','firstDate'].some(k=>old[k]!==p[k])){if(!confirm(t('confirmEdit')))return;for(const q of prior){if(q.index<=p.count)state.overrides[q.id]=paid(q);else delete state.overrides[q.id]}}state.products[i]=p}else{if(state.products.length>=100){$('error').textContent=t('limit');return}state.products.push(p)}const added=!editing;save();closeEditor();render();if(added){requestAnimationFrame(()=>{const scroller=$('timelineScroll');scroller.scrollTop=scroller.scrollHeight;const list=$('priceList');list.scrollTop=list.scrollHeight;})}};
+$('delete').onclick=()=>{if(!editing)return;const p=state.products.find(q=>q.id===editing);if(confirm('“'+p.name+'” '+t('confirmDelete'))){state.products=state.products.filter(q=>q.id!==editing);state.overrides=Object.fromEntries(Object.entries(state.overrides).filter(([k])=>!k.startsWith(editing+'-')));save();closeEditor();render()}};
+document.addEventListener('click',e=>{const pay=e.target.closest('[data-pay]');if(pay){status(pay.dataset.pay);return}const edit=e.target.closest('[data-edit]');if(edit)openEditor(edit.dataset.edit)});
+$('reset').onclick=()=>{if(confirm(t('confirmReset'))){state.overrides={};save();render()}};
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify({format:'apple-taksit-modern-v1',...state,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download='apple-taksit-yedek.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};
+$('import').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.format==='apple-taksit-modern-v1'&&Array.isArray(data.products)&&data.products.length<=100&&data.products.every(valid)&&data.overrides&&typeof data.overrides==='object'&&!Array.isArray(data.overrides)){if(confirm(t('confirmImport'))){state={products:data.products,overrides:data.overrides};save();render()}}else if(data.format==='apple-taksit-yedek-v1'&&data.overrides&&typeof data.overrides==='object'){state.overrides=data.overrides;save();render();alert(t('oldImported'))}else throw Error('Invalid')}catch(e){alert(t('invalidBackup'))}e.target.value=''};
+$('langTr').onclick=()=>setLanguage('tr');$('langDe').onclick=()=>setLanguage('de');setLanguage(language);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});window.addEventListener('focus',render);if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+// Handle touch motion inside these two zones without native elastic overscroll.
+function bindBoundedTouch(el,axisFor){
+ let gesture=null;
+ const clamp=(n,max)=>Math.max(0,Math.min(n,Math.max(0,max)));
+ el.addEventListener('touchstart',e=>{
+   if(e.touches.length!==1){gesture=null;return;}
+   const p=e.touches[0];
+   gesture={id:p.identifier,x:p.clientX,y:p.clientY,left:clamp(el.scrollLeft,el.scrollWidth-el.clientWidth),top:clamp(el.scrollTop,el.scrollHeight-el.clientHeight),axis:axisFor(e.target),moved:false};
+ },{passive:true});
+ el.addEventListener('touchmove',e=>{
+   if(!gesture||e.touches.length!==1)return;
+   const p=e.touches[0];if(p.identifier!==gesture.id)return;
+   const dx=p.clientX-gesture.x,dy=p.clientY-gesture.y;
+   if(!gesture.moved&&Math.max(Math.abs(dx),Math.abs(dy))<5)return;
+   gesture.moved=true;
+   if(e.cancelable)e.preventDefault();
+   if(gesture.axis==='x')el.scrollLeft=clamp(gesture.left-dx,el.scrollWidth-el.clientWidth);
+   else el.scrollTop=clamp(gesture.top-dy,el.scrollHeight-el.clientHeight);
+ },{passive:false});
+ el.addEventListener('touchend',e=>{if(gesture?.moved&&e.cancelable)e.preventDefault();gesture=null;},{passive:false});
+ el.addEventListener('touchcancel',()=>{gesture=null;},{passive:true});
+}
+bindBoundedTouch($('timelineScroll'),target=>target.closest('th:first-child,td:first-child')?'y':'x');
+bindBoundedTouch($('priceList'),()=> 'y');
+</script></body></html>
