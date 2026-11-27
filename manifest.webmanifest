@@ -1,11 +1,11 @@
 {
-  "name": "Taksit Takibim",
-  "short_name": "Taksit Takibim",
+  "name": "Finora",
+  "short_name": "Finora",
   "start_url": "./?source=homescreen",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f5fa",
-  "theme_color": "#5951d8",
+  "background_color": "#f2f4f9",
+  "theme_color": "#6254d9",
   "icons": [
     {
       "src": "./takip-iphone-20261122.png",
@@ -23,5 +23,6 @@
       "type": "image/png"
     }
   ],
-  "id": "./"
+  "id": "./",
+  "description": "Akıllı finans yönetimi / Intelligentes Finanzmanagement"
 }
