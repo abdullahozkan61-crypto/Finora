@@ -1,1 +1,1 @@
-Finora V42 — PWA safe-area layout. Back up existing data before updating. Physical iOS device testing required.
+Finora V44 — non-translucent iOS status bar and system-managed viewport. Back up data before updating; reinstall home-screen shortcut to refresh launch metadata. Physical iOS testing required.
