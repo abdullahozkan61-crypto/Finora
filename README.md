@@ -1,3 +1,2 @@
-Finora V52
-
-Adjusted header slogan position; retains V51 timeline scrolling.
+Finora V53
+Documents, OCR (network required initially), full JSON backup with original files. Save via iOS share sheet to iCloud Drive/Finora.
