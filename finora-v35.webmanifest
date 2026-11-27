@@ -1,0 +1,28 @@
+{
+  "name": "Finora",
+  "short_name": "Finora",
+  "start_url": "./?source=homescreen",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f4f9",
+  "theme_color": "#6254d9",
+  "icons": [
+    {
+      "src": "./finora-v35-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./finora-v35-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./finora-v35-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "description": "Akıllı finans yönetimi / Intelligentes Finanzmanagement"
+}

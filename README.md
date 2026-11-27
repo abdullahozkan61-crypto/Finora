@@ -1,4 +1,4 @@
-# Finora · V34
+# Finora · V35
 
 Akıllı finans yönetimi / Intelligentes Finanzmanagement.
 
