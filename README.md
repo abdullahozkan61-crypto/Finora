@@ -1,5 +1,7 @@
-# Finora · V35
+# Finora · V37
 
 Akıllı finans yönetimi / Intelligentes Finanzmanagement.
 
 GitHub Pages: mevcut deponun main dalına dosyaları yükleyin. Eski kayıt anahtarları ve yedek formatları korunmuştur.
+
+V37: kompakt alt menü ve iOS güvenli ekran alanı düzenlemesi.
