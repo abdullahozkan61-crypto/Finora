@@ -5,5 +5,5 @@ Navigation: Documents before Settings.
 
 V60: PDF text extraction and scanned-page OCR (network required), additional invoice items, refund log, calendar export for payments and warranties, collapsible analysis, experimental local device-authentication screen lock (not encryption). Existing storage keys retained. Back up before deployment. Browser/device testing required. Refunds do not change financing contracts automatically. Calendar alerts require importing the ICS file. 
 
-## V61
+## V62
 New compact dashboard and installment cards; invoice entry uses payment choice, invoice details, and an installment-only third step. Existing IndexedDB and localStorage keys remain unchanged. Upload all files including ui61.js and ui61.css. Back up before upgrading. Browser execution was blocked in the build environment; iPhone, OCR, backup/restore and WebAuthn require device testing.
