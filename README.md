@@ -1,4 +1,4 @@
-Finora V56
+Finora V57
 
 - Timeline: native horizontal scrolling, no nested vertical scroll, legend outside table.
 - Analysis: visible native month slider and stable product selection.
@@ -7,3 +7,5 @@ Finora V56
 - Existing localStorage keys retained.
 
 - Invoice-only attachments; cash purchases and archive retained. Existing invoice database retained.
+
+- Final V57: icon-only close controls for product details and invoice review; separated product action icons. OCR requires internet for library loading.
