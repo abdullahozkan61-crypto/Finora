@@ -1,2 +1,2 @@
-Finora V61
-Independent archive, settings gear, single add entry in installments, archive search and sorting, active-debt-only early payoff. Existing storage and backup format retained.
+Finora V62
+Archive cards, compact debt chart, add button at top, analysis before archive. Existing storage retained.
