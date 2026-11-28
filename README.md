@@ -1,4 +1,4 @@
-Finora V55
+Finora V56
 
 - Timeline: native horizontal scrolling, no nested vertical scroll, legend outside table.
 - Analysis: visible native month slider and stable product selection.
