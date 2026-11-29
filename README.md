@@ -1,3 +1,3 @@
-Finora V67 Gold Edition
-
-Deploy all files together at the existing origin to retain local data. Export a backup first. On iOS, reinstall the home-screen shortcut if the old icon remains.
+FINORA V68 GOLD EDITION — test build
+Base: V67. Existing localStorage key and manifest identity retained. Deploy all files together on the same HTTPS origin/path. Export a full backup from V67 before deployment. Do not remove the previous version until the new version is tested.
+Static JavaScript syntax checked. Browser navigation blocked by environment policy; iPhone/Safari, migration, backup/restore and offline end-to-end testing not completed. Not a verified production release. Splash, full report styling, comprehensive rollback and all 40 visual/functional acceptance checks are not complete.
