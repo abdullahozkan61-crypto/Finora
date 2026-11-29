@@ -23,3 +23,7 @@ V77: Existing decorated headings use a shared 130 × 4 px horizontal gradient un
 Ayarlar ve ürün düzenleyici başlıkları V77 Arşiv stiliyle eşleştirildi; yalnızca CSS ve sürüm metinleri değişti.
 
 V79: Settings cards share archive frame tokens; settings outer frame removed; action rows and version typography unified. Device visual test pending.
+
+V80: Ayarlar başlığı Genel Ayarlar kartına taşındı; ürün düzenleyici kapatma düğmesinde tek kenarlık. Diğer kartlar ve ödeme mantığı değişmedi.
+
+V81: Yeni ürün ekle penceresi ana kartlarla aynı 16px sağ/sol boşluğa sahip. Diğer tasarım ve işlevler korunur.

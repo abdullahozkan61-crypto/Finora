@@ -136,3 +136,16 @@ html body #v31settings .version73 .version32 small{font-size:13px!important;colo
 html body #v31settings .version73 button{width:44px!important;height:44px!important;min-height:44px!important;}
 html body #editor #formTitle{font-weight:600!important;}
 }
+
+/* V80: one settings hero card; preserve the editor close focus indicator as a single border. */
+@media screen {
+html body main #v31settings.panel > #general32{background:var(--hero73)!important;}
+html body main #v31settings.panel #general32 > #settingsHeading32{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;margin:0 0 16px!important;font-size:19px!important;font-weight:600!important;line-height:26px!important;}
+html body #editor #close,html body #editor #close:focus,html body #editor #close:focus-visible{outline:none!important;box-shadow:none!important;border:1px solid var(--frame73)!important;}
+html body #editor #close:focus-visible{border-color:var(--gold)!important;background:var(--setting-tint)!important;}
+}
+
+/* V81: editor uses the same 16px side gutters as main cards. */
+@media screen {
+html body #editor{box-sizing:border-box!important;inset:auto 16px 0!important;width:calc(100% - 32px)!important;max-width:540px!important;margin:0 auto!important;}
+}
