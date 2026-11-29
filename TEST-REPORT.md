@@ -1,33 +1,28 @@
-# V70 test raporu
-Node.js sözdizimi: tüm gömülü scriptler, v70.js ve sw.js başarılı. Chromium localhost ve yönlendirilmiş HTTPS navigasyonu ERR_BLOCKED_BY_ADMINISTRATOR ile engellendi. Aşağıdaki 21 alan önceki inceleme listesidir; özgün onay listesi doğrulanmadı.
+# FINORA V71 GOLD — kontrol raporu
+23 madde için kod değişiklikleri / koruma; gerçek iPhone PWA testi yapılmadı. Chromium HTTP navigasyonu ERR_BLOCKED_BY_ADMINISTRATOR ile engellendi. Görsel ve etkileşim sonuçları doğrulanmadı.
 
-| No | Alan | Sonuç |
-|---|---|---|
-|1|Ana sayfa / borç|Tarayıcı testi yapılmadı|
-|2|İlerleme çubuğu|Renk ayrımı kodda düzenlendi; görsel test yok|
-|3|Toplam / ödenen|İşlevsel test yok|
-|4|Yaklaşan ödeme|Manuel/otomatik etiket düzenlendi; test yok|
-|5|Borç dağılımı|Renk kuralı düzenlendi; test yok|
-|6|Aktif kartlar|Yüzde ve eski gözlemci müdahalesi düzenlendi; test yok|
-|7|Düzenle / detay / sil|Eski gözlemci müdahalesi kaldırıldı; buton testi yok|
-|8|Yıllık takvim|Test yok|
-|9|Taksit tablosu|Test yok|
-|10|Durum simgeleri|Test yok|
-|11|Borç trendi|Test yok|
-|12|Borç kapatma|Test yok|
-|13|Yıllık özet|Renk ayrımı düzenlendi; test yok|
-|14|Simülasyon|Test yok|
-|15|Arşiv|Test yok|
-|16|Arama / filtre / sıralama|Kod düzenlendi; test yok|
-|17|Ayarlar|Test yok|
-|18|Bütçe|Test yok|
-|19|Açık ve koyu tema|Görsel test yok|
-|20|Mobil|Esnek yerleşim düzenlendi; cihaz testi yok|
-|21|Ürün / fatura|Test yok|
+1. Finans Asistanı: kontrast CSS düzenlendi.
+2. Kalan Borç: ortak başlık çizgisi.
+3. Üst menü: sabit siyah CSS korundu.
+4. Alt menü: aynı siyah CSS.
+5. Borç dağılımı boşluğu: CSS düzenlendi.
+6. Aktif filtre: yalnız açık taksitler; üç filtre kaldırıldı.
+7. Ürün çizgisi: CSS düzenlendi.
+8. Yıllık takvim: mevcut işlev korundu.
+9. Ödeme işaretleri: yeşil CSS.
+10. Ayrıntılar: açılır başlık ve durum CSS.
+11. Aylık grafik: boşluk CSS.
+12. Tahmini borç: başlık ve tarih düzeni.
+13. Kapatılabilecek borçlar: bağımsız görsel kutu.
+14. Yıllık özet: kronolojik yıl, benzersiz ürün sayısı, ödenen tutar.
+15. Simülasyon: bağımsız görsel kutu.
+16. Arşiv: ortak başlık.
+17. Başlık standardı: incelen renk geçişli çizgi.
+18. Ayarlar başlığı: ortak stil.
+19. Bütçe: genel ayarlarda miktar girişi, değişiklikte kayıt.
+20. Geri dönüşüm: genel ayarlara taşındı.
+21. V71: sürüm dosyası, yeni cache, güncelleme kontrolü. Gerçek güncelleme testi yapılmadı.
+22. PWA kimliği, veri anahtarları ve yedek formatı korundu; senkronizasyon eklenmedi.
+23. F. simgesi: PNG dosyaları güncellendi; iOS simge yenilemesi doğrulanmadı.
 
-Ek: Tam yedeğe ödeme geçmişi eklendi, yedek başarısızsa güncelleme engellendi, sürüm varlıkları ve cache adı değiştirildi. Çevrimdışı, geri yükleme, veri geçişi ve Safari test edilmedi. Tüm eski CSS/JS katmanları yeniden yapılandırılmadı. Orijinal ZIP değiştirilmedi.
-
-## Ek doğrulama
-- 6 gömülü script ve iki harici JS: Node sözdizimi başarılı.
-- 11 çekirdek assertion başarılı: taksit sayısı, toplam, ay sonu, artık yıl, manuel/otomatik ödeme, override, geçerli/geçersiz veri.
-- Chromium başlatma denemesi zaman aşımına uğradı. Arayüz ve gerçek cihaz testleri tamamlanmadı.
+Otomatik: 11 önceki çekirdek hesaplama/veri assertion başarılı; inline JS ve harici JS sözdizimi başarılı. Bu testler 23 maddenin görsel/işlevsel doğrulaması değildir. Eski CSS katmanlarının tamamı yeniden yapılandırılmadı. Kurulum öncesi iCloud yedeği alın; uygulamayı silmeyin.
