@@ -96,3 +96,11 @@ html,body,main{overscroll-behavior-x:none!important;}
 html body #v31settings #security32,html body #v31settings #historyCard39{display:none!important;}
 html body #v31settings .settingsActions73{margin:0 0 12px!important;}
 }
+
+/* V77: one in-flow decorative underline for existing decorated headings. */
+@media screen {
+html body .heading71,html body .hero74 .heroHeading74,html body #v31hero .heading71{padding-left:0!important;}
+html body .heading71:before,html body .hero74 .heroHeading74:before,html body #v31hero .heading71:before{content:none!important;display:none!important;}
+html body .heading71:after,html body .hero74 .heroHeading74:after,html body #v31hero .heading71:after{content:""!important;display:block!important;position:static!important;float:none!important;transform:none!important;clip-path:none!important;width:130px!important;max-width:100%!important;height:4px!important;margin:6px 0 0!important;padding:0!important;border:0!important;border-radius:2px!important;background:linear-gradient(90deg,#c49a36 0%,#e0c16d 40%,transparent 100%)!important;}
+html.dark body .heading71:after,html.dark body .hero74 .heroHeading74:after,html.dark body #v31hero .heading71:after{background:linear-gradient(90deg,#ffe5a3 0%,#d4af37 40%,transparent 100%)!important;}
+}

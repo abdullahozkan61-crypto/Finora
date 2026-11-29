@@ -16,3 +16,5 @@ Dört ana üst kart ortak 430px yükseklik, aynı başlangıç, başlık ve renk
 - İçe aktarmada otomatik yedek indirme kaldırıldı (iOS önizlemesini tetikleyebiliyordu); kullanıcıya önceden manuel yedek uyarısı ve başarı bildirimi. Veri biçimi korunur.
 - Yatay sayfa overscroll sınırlandı; iOS sistem hareketleri cihazda doğrulanmalı.
 - Sürüm numaralı CSS/JS ve yeni servis çalışanı önbelleği.
+
+V77: Existing decorated headings use a shared 130 × 4 px horizontal gradient underline, 6 px below the title, fading into the background. No payment or storage logic changes.
