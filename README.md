@@ -1,2 +1,2 @@
-# FINORA V77 GOLD
+# FINORA V79 GOLD
 Deploy all files together at the existing hosting origin. Back up before updating.

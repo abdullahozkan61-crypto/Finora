@@ -18,3 +18,8 @@ Dört ana üst kart ortak 430px yükseklik, aynı başlangıç, başlık ve renk
 - Sürüm numaralı CSS/JS ve yeni servis çalışanı önbelleği.
 
 V77: Existing decorated headings use a shared 130 × 4 px horizontal gradient underline, 6 px below the title, fading into the background. No payment or storage logic changes.
+
+## V78
+Ayarlar ve ürün düzenleyici başlıkları V77 Arşiv stiliyle eşleştirildi; yalnızca CSS ve sürüm metinleri değişti.
+
+V79: Settings cards share archive frame tokens; settings outer frame removed; action rows and version typography unified. Device visual test pending.
