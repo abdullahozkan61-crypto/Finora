@@ -1,5 +1,4 @@
-# V73 test report
-- JavaScript syntax: passed (node --check v72.js).
-- Existing core test: 11 assertions passed.
-- Browser navigation blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR); visual and interactive verification not completed.
-- Real iPhone, backup restore, hosted update and migration not verified.
+# V74 test
+node --check v72.js: PASS
+node test-core.cjs: 11 assertions passed (existing isolated core tests).
+Chromium navigation blocked by administrator for HTTP and file URLs; visual and backup restore tests not completed. iPhone test not performed.

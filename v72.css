@@ -46,3 +46,29 @@ html body .settingsActions73{display:block!important}html body .settingsActions7
 html body .version73{display:grid;grid-template-columns:1fr 48px;align-items:center;gap:8px}html body .version73 .version32{display:grid;gap:5px;text-align:left;margin:0;color:var(--ink);font-size:14px}html body .version73 .version32 strong{font-size:20px}html body .version73 button{border:1px solid var(--frame73)!important;border-radius:50%!important;width:44px;height:44px;padding:0!important;display:grid;place-items:center}html body .version73 p:not(.version32){grid-column:1/-1;margin:0}html body .version73 p:empty{display:none}
 }
 @media screen{html body #v31analysis .frame73{margin:0!important}html body #v31hero .month-summary .kpi strong{color:var(--ink)!important}html body .settingsActions73 #undo36:after{content:none!important}html body #v31hero.hero73{background:var(--hero73)!important}html body .top .active73{min-height:0!important}html body .frame73 .heading71{color:var(--ink)!important}}
+@media screen {
+:root{--frame73:#b5a68e;--card73:#fffdfa;--hero73:#eee7da;--hero-height74:430px}
+:root.dark{--frame73:#80766a;--card73:#202022;--hero73:#2b2926}
+html body main{padding:12px 16px!important;overflow-anchor:none!important}
+html body main>.top,html body #archivePanel.archive73{margin:0!important;padding:0!important;min-height:0!important;background:transparent!important;border:0!important}
+html body .hero74,html body #v31hero.hero74,html body .top .distribution72.hero74,html body #archivePanel .hero74{box-sizing:border-box!important;width:100%!important;height:var(--hero-height74)!important;min-height:var(--hero-height74)!important;max-height:none!important;margin:0 0 12px!important;padding:16px!important;border:1px solid var(--frame73)!important;border-radius:18px!important;background:var(--hero73)!important;overflow:auto!important;display:flex;flex-direction:column;gap:0!important;box-shadow:none!important}
+html body .hero74[hidden]{display:none!important}
+html body .hero74 .panel-title{margin:0!important;padding:0!important;display:block!important}
+html body .hero74 .heroHeading74{font-size:19px!important;font-weight:600!important;line-height:26px!important;min-height:26px!important;margin:0 0 12px!important;padding:0 0 0 15px!important;color:var(--ink)!important;position:relative!important}
+html body .hero74 .heroHeading74:before{top:13px!important;height:22px!important}
+html body #heroDebt,html body .distribution72 .goldtotal,html body #archiveSummary62>strong{font-size:32px!important;line-height:40px!important;margin:0 0 10px!important;font-weight:600!important;color:var(--gold)!important}
+html body #heroBar69,html body .distribution72 .goldmain{height:24px!important;min-height:24px!important;margin:0 0 12px!important}
+html body #v31hero .month-summary .kpi,html body #archiveSummary62,html body #archiveSummary62>div>div,html body .hero-totals>div{background:transparent!important;border:0!important;box-shadow:none!important}
+html body #archiveSummary62{padding:0!important;margin:0!important}
+html body .hero74 .overview{background:transparent!important;border:0!important;padding:0!important}
+html body .frame73:not(.hero74),html body #v31analysis .analysis-block.frame73:not([hidden]),html body .panel.frame73:not(.hero74){background:var(--card73)!important;border:1px solid var(--frame73)!important;border-radius:18px!important;box-shadow:none!important}
+html body #v31analysis .goldclose:not(:last-child) *,html body #v31analysis .goldclose:not(:last-child){background-color:transparent!important;box-shadow:none!important}
+html body #v31analysis .goldclose:last-child{background:var(--hero73)!important}
+html body .active73 .price-row{padding:12px!important;margin:0 0 12px!important;border-color:var(--frame73)!important}
+html body header.head .header-slogan50{display:block!important;visibility:visible!important;opacity:1!important;color:#e2c58f!important;min-width:0!important;font-size:10px!important}
+html body .settingsActions73 .bin71 summary,html body .settingsActions73 #undo36{min-height:66px!important;gap:14px!important;font-size:16px!important}
+html body .settingText73 small{font-size:13px!important;line-height:1.35!important}
+html body .version73 button{width:48px!important;height:48px!important;min-height:48px!important}
+html body .version73 button svg{width:26px;height:26px}
+}
+@media screen{html body .distribution72 .overview .goldnote{order:2;margin:8px 0!important}html body .distribution72 .overview .goldtotal{order:0}html body .distribution72 .overview .goldmain{order:1}html body .distribution72 .overview .goldsplit{order:3}html body .distribution72 .overview #active69{order:4}html body .distribution72 .overview>div:has(>.goldtotal){display:flex;flex-direction:column}html body .hero74>*{flex-shrink:0}html body .hero74 .chart-scroll{min-height:0}html body #v31hero.hero74 #heroDebt{color:var(--gold)!important}}
