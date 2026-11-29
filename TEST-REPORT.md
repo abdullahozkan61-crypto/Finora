@@ -1,4 +1,1 @@
-# V74 test
-node --check v72.js: PASS
-node test-core.cjs: 11 assertions passed (existing isolated core tests).
-Chromium navigation blocked by administrator for HTTP and file URLs; visual and backup restore tests not completed. iPhone test not performed.
+V76: node syntax checks (inline JS, v72.js, sw.js) passed; 11 core assertions passed. iOS preview, gestures, settings visual and actual backup restore not device-tested.

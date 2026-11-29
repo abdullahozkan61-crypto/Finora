@@ -3,3 +3,16 @@ V72 GOLD temel alınmıştır. Kullanıcı onayı: dört sekmede ortak üst öze
 
 ## V74 GOLD
 Dört ana üst kart ortak 430px yükseklik, aynı başlangıç, başlık ve renk standardı; alt kartlar içerik boyutuna göre. Ana sayfa grafiği korunur. Koyu mod çerçeve kontrastı artırıldı, iç renkler sadeleştirildi, ayarlar simgeleri büyütüldü. Yedek formatı ve içe aktarma kodu korunmuştur; gerçek cihazda eski yedekle test gereklidir.
+
+## V75 GOLD
+- Üst kutular aynı başlangıç, başlık, açıklama, rakam ve grafik standardı; yükseklik içeriğe göre, eşit bitiş şartı yok.
+- Ana sayfa açıklaması: Aktif alışverişlerin kalan borcu (TR/DE). Dekoratif çizgi ortak, açık mod kontrastı düzeltildi.
+- Analiz dış çerçevesi, grafik açıklaması ve yıllık özet sıralama başlığı düzenlendi.
+- Ayarlarda güvenlik ve ödeme geçmişi görünümü gizlendi; geçmiş verisi ve geri alma korundu. Geri dönüşüm ve geri alma, raporların altına taşındı.
+- Yedek formatı ve hesaplama mantığı korunur. Gerçek cihaz ve geri yükleme testi henüz doğrulanmadı.
+
+## V76
+- Ayarlar: güvenlik ve ödeme geçmişi görünmez; geri dönüşüm ve geri al sürüm kartından önce. Render için gerekli geçmiş DOM kayıtları korunur.
+- İçe aktarmada otomatik yedek indirme kaldırıldı (iOS önizlemesini tetikleyebiliyordu); kullanıcıya önceden manuel yedek uyarısı ve başarı bildirimi. Veri biçimi korunur.
+- Yatay sayfa overscroll sınırlandı; iOS sistem hareketleri cihazda doğrulanmalı.
+- Sürüm numaralı CSS/JS ve yeni servis çalışanı önbelleği.

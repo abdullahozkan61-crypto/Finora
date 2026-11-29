@@ -72,3 +72,27 @@ html body .version73 button{width:48px!important;height:48px!important;min-heigh
 html body .version73 button svg{width:26px;height:26px}
 }
 @media screen{html body .distribution72 .overview .goldnote{order:2;margin:8px 0!important}html body .distribution72 .overview .goldtotal{order:0}html body .distribution72 .overview .goldmain{order:1}html body .distribution72 .overview .goldsplit{order:3}html body .distribution72 .overview #active69{order:4}html body .distribution72 .overview>div:has(>.goldtotal){display:flex;flex-direction:column}html body .hero74>*{flex-shrink:0}html body .hero74 .chart-scroll{min-height:0}html body #v31hero.hero74 #heroDebt{color:var(--gold)!important}}
+/* V75: shared intrinsic hero layout and theme contrast */
+@media screen {
+html body .hero74,html body #v31hero.hero74,html body .top .distribution72.hero74,html body #archivePanel .hero74,html body .chart-panel.hero74{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;border:1px solid var(--frame73)!important;padding:16px!important;background:var(--hero73)!important;}
+html body .hero74 .heroHeading74,html body #v31hero .heading71{font-size:19px!important;line-height:26px!important;margin:0 0 12px!important;color:var(--ink)!important;}
+html body .hero74 .heroHeading74:before,html body #v31hero .heading71:before{top:0!important;height:28px!important;background:linear-gradient(180deg,#fff1cb,#c5a779 40%,transparent)!important;}
+html:not(.dark) body .hero74 .heroHeading74:before,html:not(.dark) body #v31hero .heading71:before{background:linear-gradient(180deg,#73513d,#b08a60 40%,transparent)!important;}
+html body .heroNote75,html body .distribution72 .overview .goldnote,html body #archiveSummary62>small,html body .chart-panel.hero74 .hint{display:block!important;font-size:13px!important;font-weight:400!important;line-height:20px!important;color:var(--muted)!important;margin:0 0 4px!important;padding:0!important;}
+html body .distribution72 .overview .goldnote{order:0!important}html body .distribution72 .overview .goldtotal{order:1!important}html body .distribution72 .overview .goldmain{order:2!important}
+html body #heroDebt,html body .distribution72 .goldtotal,html body #archiveSummary62>strong{display:block!important;font-size:32px!important;line-height:40px!important;margin:0 0 10px!important;font-weight:600!important;color:var(--gold)!important;}
+html body #heroNote{color:var(--ink)!important;}html body #v31hero .hero-totals{border-color:var(--frame73)!important;}
+html body header.head .header-slogan50,html body.pwa42 header.head .header-slogan50,html body header.head .header-slogan50 *{color:#f5e5c7!important;opacity:1!important;visibility:visible!important;}
+html body .annualHeading75{display:flex!important;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;}
+html body .annualHeading75 #annualTitle{margin:0!important;flex:1;}
+html body .annualHeading75 .sort73{float:none!important;margin:0!important;min-width:36px!important;width:36px!important;height:36px!important;min-height:36px!important;padding:0!important;flex:none;}
+html body .annual71{clear:both;width:100%;}html body .annual71>div{width:100%;box-sizing:border-box;grid-template-columns:1fr 1fr 1.5fr;}
+html body #security32,html body #historyCard39{display:none!important;}
+}
+@media screen{html:not(.dark) body #v31hero .hero-totals small,html:not(.dark) body #v31hero .hero-totals strong{color:var(--ink)!important}html body .hero74 .overview>div{margin:0!important;padding:0!important}html body .hero74 .panel-title h2{margin-bottom:12px!important}html body .chart-panel.hero74{margin-top:0!important}html body .hero74 .chart-scroll{flex:none!important}html body .frame73:not(.hero74) h2.heading71{font-size:19px!important;line-height:26px!important}html body header.head,html body.pwa42 header.head{box-shadow:none!important}html body #v31hero .hero-totals{border-top:1px solid var(--frame73)!important}}
+/* V76: constrain page overscroll without disabling horizontal charts. */
+@media screen {
+html,body,main{overscroll-behavior-x:none!important;}
+html body #v31settings #security32,html body #v31settings #historyCard39{display:none!important;}
+html body #v31settings .settingsActions73{margin:0 0 12px!important;}
+}
