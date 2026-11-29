@@ -1,2 +1,3 @@
-Finora V62
-Archive cards, compact debt chart, add button at top, analysis before archive. Existing storage retained.
+# Finora V63 — Gold Edition
+
+GitHub Pages static PWA. Existing storage keys and backup format retained.
