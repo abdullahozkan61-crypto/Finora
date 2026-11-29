@@ -1,2 +1,2 @@
-# FINORA V72 GOLD
-Mevcut dağıtım adresinde dosyaları güncelleyin. Önce iCloud yedeği alın. TEST-REPORT.md dosyasına bakın.
+# FINORA V73 GOLD
+Deploy all files together at the existing hosting origin. Back up before updating.

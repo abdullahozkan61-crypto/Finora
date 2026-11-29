@@ -30,3 +30,19 @@ html body .bin71 summary{display:flex;justify-content:space-between;align-items:
 html body #modeNote{display:none!important}
 html body #v31settings #settingsHeading32{margin-top:0!important}
 html body #v31settings{margin-top:0!important}
+/* V73: unified cards */
+:root{--frame73:#b9a98e;--card73:#fffdfa;--hero73:#eee7da} :root.dark{--frame73:#62594b;--card73:#1c1c1e;--hero73:#292723}
+@media screen{
+html body .frame73,html body #v31analysis .analysis-block.frame73:not([hidden]){background:var(--card73)!important;border:1px solid var(--frame73)!important;border-radius:18px!important;padding:16px!important;box-shadow:none!important;margin:0 0 12px!important;color:var(--ink)!important}
+html body .frame73.hero73{background:var(--hero73)!important;border-color:var(--frame73)!important}
+html body #v31hero.hero73,html body #v31hero.hero73 .heading71,html body #v31hero.hero73 strong,html body #v31hero.hero73 small,html body #v31hero.hero73 span{color:var(--ink)!important}
+html body .heading71:before{top:50%!important;transform:translateY(-50%);height:22px!important}
+html body #v31hero .month-summary{margin:12px 0 0!important}html body #v31hero .month-summary .kpi{background:transparent!important;border:1px solid var(--frame73)!important}html body #v31hero .month-summary .kpi span,html body #v31hero .month-summary .kpi small{color:var(--ink)!important}
+html body .active73 .price-row{background:transparent!important;border:1px solid var(--frame73)!important;border-radius:12px!important}html body .active73 #priceList{max-height:none!important;height:auto!important;overflow:visible!important}
+html body #archivePanel.archive73{background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
+html body #v31analysis .goldclose:not(:last-child),html body #v31analysis .goldclose:not(:last-child) .gold-extra,html body #v31analysis .goldclose:not(:last-child) button{background:transparent!important;box-shadow:none!important}html body #v31analysis .goldclose:last-child{background:var(--hero73)!important;border:1px solid var(--frame73)!important}
+html body .sort73{float:right;min-width:44px!important;margin-top:-42px!important}html body #annualTitle{padding-right:52px!important}
+html body .settingsActions73{display:block!important}html body .settingsActions73 .bin71 summary,html body .settingsActions73 #undo36{display:flex!important;align-items:center;gap:12px;width:100%;text-align:left;background:transparent!important;border:0!important;box-shadow:none!important;color:var(--ink)!important;padding:10px 0!important;min-height:54px!important}html body .settingsActions73 #undo36{border-top:1px solid var(--frame73)!important;border-radius:0!important} .settingText73{flex:1;display:grid;gap:3px;white-space:normal}.settingText73 small{font-size:12px;color:var(--muted);font-weight:400}.settingsActions73 svg{flex:none;color:var(--gold)}
+html body .version73{display:grid;grid-template-columns:1fr 48px;align-items:center;gap:8px}html body .version73 .version32{display:grid;gap:5px;text-align:left;margin:0;color:var(--ink);font-size:14px}html body .version73 .version32 strong{font-size:20px}html body .version73 button{border:1px solid var(--frame73)!important;border-radius:50%!important;width:44px;height:44px;padding:0!important;display:grid;place-items:center}html body .version73 p:not(.version32){grid-column:1/-1;margin:0}html body .version73 p:empty{display:none}
+}
+@media screen{html body #v31analysis .frame73{margin:0!important}html body #v31hero .month-summary .kpi strong{color:var(--ink)!important}html body .settingsActions73 #undo36:after{content:none!important}html body #v31hero.hero73{background:var(--hero73)!important}html body .top .active73{min-height:0!important}html body .frame73 .heading71{color:var(--ink)!important}}

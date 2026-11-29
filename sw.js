@@ -1,4 +1,4 @@
-const CACHE='taksit-takibim-github-v72-gold1';
+const CACHE='taksit-takibim-github-v73-gold1';
 const ASSETS=['./','./index.html','./v72.js','./v72.css','./manifest.webmanifest','./finora-v36.webmanifest','./finora-v36-180.png','./finora-v36-192.png','./finora-v36-512.png','./apple-touch-icon.png','./favicon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('taksit-takibim-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
