@@ -27,3 +27,5 @@ V79: Settings cards share archive frame tokens; settings outer frame removed; ac
 V80: Ayarlar başlığı Genel Ayarlar kartına taşındı; ürün düzenleyici kapatma düğmesinde tek kenarlık. Diğer kartlar ve ödeme mantığı değişmedi.
 
 V81: Yeni ürün ekle penceresi ana kartlarla aynı 16px sağ/sol boşluğa sahip. Diğer tasarım ve işlevler korunur.
+
+V82: Gelecek tarihli taksitler ödeme işaretinden bağımsız olarak açık kalır; erken manuel işaretleme engellenir. Düzenlemede geleceğe taşınan taksitlerin eski işaretleri temizlenir. Mevcut veri biçimi korunur.

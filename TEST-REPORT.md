@@ -1,1 +1,1 @@
-V81: external JavaScript syntax checks passed; 11 core assertions passed. iPhone visual test not performed.
+V82: external and inline JavaScript syntax checks passed; 18 core assertions passed (actual application functions). iPhone visual and existing-device data tests not performed.
