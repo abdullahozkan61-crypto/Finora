@@ -149,3 +149,30 @@ html body #editor #close:focus-visible{border-color:var(--gold)!important;backgr
 @media screen {
 html body #editor{box-sizing:border-box!important;inset:auto 16px 0!important;width:calc(100% - 32px)!important;max-width:540px!important;margin:0 auto!important;}
 }
+
+/* V83: readable mobile typography and controls */
+@media screen {
+html body{font-size:16px!important;--muted:#625d54}
+html.dark body{--muted:#c4c0b9}
+html body #nav31.nav72 button{font-size:12px!important;min-height:54px!important;white-space:normal!important;line-height:1.2!important}
+html body #nav31 button svg{width:24px!important;height:24px!important}
+html body .product-actions72{gap:7px!important;flex-wrap:wrap}
+html body .product-actions72 button{width:44px!important;height:44px!important;min-height:44px!important;min-width:44px!important}
+html body .mini-progress{height:9px!important}
+html body :is(.progress69,.due-info,.goldnote,.archive-product,.settingText73) small,html body .hint{font-size:13px!important;line-height:1.45!important}
+html body .chart-col{flex:0 0 100px!important;min-width:100px!important;font-size:12px!important}
+html body .chart-col b{font-size:12px!important;letter-spacing:0!important}
+html body .chart-scroll{overflow-x:auto!important}
+html body .annual83 section{padding:10px 0;border-bottom:1px solid var(--frame73)}
+html body .annual83head,html body .annual83split{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+html body .annual83split{font-size:13px;color:var(--muted);margin-top:5px}
+html body .annual83head strong{color:var(--gold)}
+html body #editor :is(input,select),html body #budgetLimit{font-size:16px!important;min-height:44px!important;color:var(--ink)!important;border:1px solid var(--frame73)!important}
+html body #editor label{font-size:14px!important;line-height:1.4!important}
+html body #editor .field:has(:required) label::after{content:' *';color:var(--gold)}
+html body #editor .fields{gap:10px!important}
+html body #yearGrid button{min-height:48px!important}
+html body #yearGrid small{font-size:11px!important}
+html body #modeNote{font-size:13px!important;line-height:1.5!important}
+html body .goldmonth button{min-width:44px!important;min-height:44px!important}
+}

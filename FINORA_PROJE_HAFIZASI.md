@@ -29,3 +29,6 @@ V80: Ayarlar başlığı Genel Ayarlar kartına taşındı; ürün düzenleyici 
 V81: Yeni ürün ekle penceresi ana kartlarla aynı 16px sağ/sol boşluğa sahip. Diğer tasarım ve işlevler korunur.
 
 V82: Gelecek tarihli taksitler ödeme işaretinden bağımsız olarak açık kalır; erken manuel işaretleme engellenir. Düzenlemede geleceğe taşınan taksitlerin eski işaretleri temizlenir. Mevcut veri biçimi korunur.
+
+## V83 GOLD
+Yıllık özet toplam/ödenen/kalan ayrımı; aylık grafik açık taksitler ve ilk sütunda gecikmiş borç; iki ondalık ve para birimi; grafik eksenleri; mobil yazı, kontrast, dokunma alanları, form ve ödeme modu açıklaması. Veri biçimi korunur. Cihaz testi bekliyor.
