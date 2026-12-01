@@ -272,3 +272,6 @@ html.dark body details.panel.details > summary#detailTitle::after {background:li
  html body main .goldchart svg { margin-top: 4px!important; }
  html body main .goldmonth { margin-top: 4px!important; }
 }
+
+/* V90: explicit delete icon color, including SVG descendants */
+html body #priceList .product-actions72 button[data-delete68],html body #priceList .product-actions72 button[data-delete68] svg,html body #priceList .product-actions72 button[data-delete68] svg *{color:#ef4444!important;stroke:#ef4444!important;}
