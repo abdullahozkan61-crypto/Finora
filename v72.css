@@ -176,3 +176,31 @@ html body #yearGrid small{font-size:11px!important}
 html body #modeNote{font-size:13px!important;line-height:1.5!important}
 html body .goldmonth button{min-width:44px!important;min-height:44px!important}
 }
+/* V84 responsive layout */
+@media screen {
+html body .chart-scroll{max-width:100%!important;overflow-x:auto!important;scroll-snap-type:x proximity; padding-bottom:10px!important;}
+html body .chart-scroll .chart-bars{display:flex!important;grid-template-columns:none!important;width:max-content!important;min-width:100%!important;justify-content:flex-start!important;gap:12px!important;padding:8px 4px!important;box-sizing:border-box!important;}
+html body .chart-scroll .chart-col{flex:0 0 104px!important;width:104px!important;min-width:104px!important;scroll-snap-align:start;}
+html body .chart-panel .scroll-hint{display:block!important;font-size:13px!important;}
+html body #timelineScroll{max-width:100%!important;isolation:isolate;}
+html body #calendar :is(th,td){min-width:96px!important;font-size:13px!important;padding:8px!important;}
+html body #calendar :is(th,td):first-child{position:sticky!important;left:0!important;z-index:3!important;min-width:120px!important;max-width:120px!important;background:var(--card73)!important;white-space:normal!important;overflow-wrap:anywhere;}
+html body #calendar .pname,html body #calendar .cellamt{font-size:13px!important;line-height:1.35!important;}
+html body #calendar .psub{font-size:12px!important;}
+html body .goldchart svg{width:100%!important;height:auto!important;max-height:none!important;overflow:hidden!important;}
+html body #goldTicks{display:none!important;}
+html body .forecast84{font-size:14px;text-align:center;color:var(--muted);}
+html body .annual83 details summary,html body .invoice84 summary{padding:14px 0;font-size:15px;font-weight:600;cursor:pointer;}
+html body .annual83 .current84{border-left:3px solid var(--gold);padding-left:10px;}
+html body #editor .invoice84{grid-column:1/-1;min-width:0;border-top:1px solid var(--frame73);}
+html body #editor .invoice84 .field{margin-bottom:10px;}
+html.dark body #editor :is(input,select){background-color:#292b30!important;border-color:#62636a!important;}
+html body #nav31 #goldAdd span{width:50px!important;height:50px!important;}
+html body #nav31 button[aria-current=true]{background:var(--setting-tint)!important;border-radius:12px!important;}
+html body #nav31{padding-bottom:max(8px,env(safe-area-inset-bottom))!important;}
+html body .archive-meta61,html body .header-slogan50{font-size:13px!important;line-height:1.4!important;}
+html body .archive-name62{font-size:16px!important;}
+html body .actions68{gap:10px!important;flex-wrap:wrap!important;}
+html body .actions68 button{min-height:44px!important;}
+html body .danger68{color:#d85b60!important;}
+}
