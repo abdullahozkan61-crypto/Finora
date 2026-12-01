@@ -204,3 +204,28 @@ html body .actions68{gap:10px!important;flex-wrap:wrap!important;}
 html body .actions68 button{min-height:44px!important;}
 html body .danger68{color:#d85b60!important;}
 }
+/* V85: requested simplification */
+html body :is(#goal36,#monthNote,#nextMonthNote,.timeline-panel #today,.timeline-panel .hint,.timeline-panel .scroll-hint,[data-i18n=trendNote],.forecast84,.chart-panel .hint,.chart-panel .scroll-hint){display:none!important}
+html body .mini-progress i{background:#39a96b!important}
+html body .progress69 small:first-child{color:#39a96b!important}
+html body .product-actions72 button.danger68{color:#e05252!important}
+html body #calendar{border-collapse:separate!important;border-spacing:0!important;table-layout:fixed!important;width:max-content!important;min-width:0!important}
+html body #timelineScroll{overflow-x:auto!important;overflow-y:hidden!important;max-height:none!important;scrollbar-width:none!important;position:relative!important}
+html body #timelineScroll::-webkit-scrollbar{display:none!important}
+html body #calendar :is(th,td){position:static!important;width:96px!important;min-width:96px!important;max-width:96px!important}
+html body #calendar :is(th,td):first-child{position:sticky!important;left:0!important;z-index:5!important;width:132px!important;min-width:132px!important;max-width:132px!important;background:var(--card73)!important;box-shadow:2px 0 0 var(--line)!important}
+html body #calendar .paycell[data-status69]{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+html body #calendar .paycell:is([data-status69=confirmed],[data-status69=assumed]){color:#39a96b!important}
+html body #detailTitle{display:flex!important;align-items:center;justify-content:space-between;list-style:none!important}
+html body #detailTitle::after{content:'⌄';font-size:23px;line-height:1; color:var(--ink)}
+html body details[open]>#detailTitle::after{transform:rotate(180deg)}
+html body #detailTitle::-webkit-details-marker{display:none}
+html body .chart-scroll{container-type:inline-size;scroll-snap-type:none!important}
+html body .chart-scroll #chartBars{gap:0!important;padding:0!important;min-width:100%!important;width:max-content!important}
+html body .chart-scroll #chartBars .chart-col{flex:0 0 calc(100cqw / 12)!important;width:calc(100cqw / 12)!important;min-width:calc(100cqw / 12)!important;font-size:9px!important;white-space:normal!important;overflow-wrap:anywhere;line-height:1.15!important}
+html body .chart-scroll #chartBars .chart-col b{font-size:8px!important;white-space:normal!important;overflow-wrap:anywhere}
+html body .goldchart svg{width:100%!important;height:auto!important;max-height:none!important}
+html body .goldchart svg path[stroke="var(--gold)"]{stroke-dasharray:none!important}
+html body .goldchart .goldtotal{font-size:24px!important;margin:0!important}
+html body #archiveList :focus:not(:focus-visible){outline:none!important;box-shadow:none!important}
+@media (pointer:coarse){html body #archiveList :focus{outline:none!important;box-shadow:none!important;-webkit-tap-highlight-color:transparent}}
