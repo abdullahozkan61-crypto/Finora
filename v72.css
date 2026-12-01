@@ -275,3 +275,11 @@ html.dark body details.panel.details > summary#detailTitle::after {background:li
 
 /* V90: explicit delete icon color, including SVG descendants */
 html body #priceList .product-actions72 button[data-delete68],html body #priceList .product-actions72 button[data-delete68] svg,html body #priceList .product-actions72 button[data-delete68] svg *{color:#ef4444!important;stroke:#ef4444!important;}
+
+/* V93: annual product names only */
+html body .annual83 details[data-year]>summary{display:block!important;list-style:none!important;padding:0!important;font-size:inherit!important;font-weight:inherit!important;cursor:pointer;}
+html body .annual83 details[data-year]>summary::-webkit-details-marker{display:none;}
+.annual93arrow{display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);vertical-align:3px;margin-left:5px;}
+.annual83 details[open] .annual93arrow{transform:rotate(225deg);vertical-align:0;}
+.annual93names{margin:8px 0 0;padding:0 0 0 18px;color:var(--ink);font-size:14px;overflow-wrap:anywhere;}
+.annual93names li{padding:4px 0;}
