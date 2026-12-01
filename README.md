@@ -1,2 +1,2 @@
-FINORA V88 GOLD
-V87 tabanında yalnızca tüm taksit ayrıntıları başlığının alt çizgisi diğer başlıklarla eşleştirildi.
+FINORA V89 GOLD
+V88 temelinde boşluklar azaltıldı ve dokunmatik yakınlaştırma engellendi.

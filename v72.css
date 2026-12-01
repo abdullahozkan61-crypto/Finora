@@ -257,3 +257,18 @@ html body details.panel.details > summary#detailTitle::-webkit-details-marker {d
 html body details.panel.details > summary#detailTitle {grid-template-columns:minmax(0,1fr) 18px!important;column-gap:8px!important;row-gap:0!important;padding:0!important;margin:0 0 12px!important;min-height:0!important;line-height:1.3!important;font-size:clamp(12px,4vw,19px)!important;}
 html body details.panel.details > summary#detailTitle::after {grid-column:1 / -1!important;position:static!important;width:130px!important;max-width:100%!important;height:4px!important;margin:6px 0 0!important;padding:0!important;border:0!important;border-radius:2px!important;background:linear-gradient(90deg,#c49a36 0%,#e0c16d 40%,transparent 100%)!important;}
 html.dark body details.panel.details > summary#detailTitle::after {background:linear-gradient(90deg,#ffe5a3 0%,#d4af37 40%,transparent 100%)!important;}
+
+/* V89: compact spacing and fixed touch scale. */
+@media screen {
+ html, body { touch-action: manipulation; }
+ html body :is(button,a,summary,input,select,textarea,.goldmonth) { touch-action: manipulation; }
+ html body main .panel-title { margin-bottom: 6px!important; }
+ html body main .heading71, html body main .hero74 .heroHeading74, html body main #v31hero .heading71 { margin-bottom: 8px!important; }
+ html body main .hero74 .panel-title h2 { margin-bottom: 8px!important; }
+ html body main #v31hero .hero-totals { margin-top: 10px!important; padding-top: 8px!important; padding-bottom: 0!important; }
+ html body main #v31hero .month-summary { margin: 6px 0 0!important; padding-top: 6px!important; gap: 12px!important; }
+ html body main #v31hero .month-summary .kpi { padding: 0!important; margin: 0!important; min-height: 0!important; gap: 3px!important; }
+ html body main #v31hero .month-summary .kpi small:empty { display:none!important; }
+ html body main .goldchart svg { margin-top: 4px!important; }
+ html body main .goldmonth { margin-top: 4px!important; }
+}

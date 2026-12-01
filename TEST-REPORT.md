@@ -1,2 +1,1 @@
-V88: gerçek iPhone görsel testi yapılmadı.
-18 assertions and external JS syntax passed
+18 finansal regresyon kontrolü ve JS sözdizimi kontrolü. Gerçek iPhone testi yapılmadı.
